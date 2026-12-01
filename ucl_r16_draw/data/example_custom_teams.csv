@@ -1,0 +1,17 @@
+name,association,group,position,coefficient
+Club A1,ENG,A,winner,120
+Club B1,ESP,B,winner,110
+Club C1,GER,C,winner,100
+Club D1,ITA,D,winner,90
+Club E1,FRA,E,winner,80
+Club F1,ENG,F,winner,70
+Club G1,ESP,G,winner,60
+Club H1,POR,H,winner,50
+Club A2,ESP,A,runner_up,95
+Club B2,ENG,B,runner_up,85
+Club C2,ITA,C,runner_up,75
+Club D2,GER,D,runner_up,65
+Club E2,ENG,E,runner_up,55
+Club F2,NED,F,runner_up,45
+Club G2,FRA,G,runner_up,35
+Club H2,ESP,H,runner_up,25

@@ -1,0 +1,81 @@
+rule_set,draw_no,tie_no,runner_up,winner,same_association
+original,1,1,Porto,Arsenal,False
+original,1,2,Paris Saint-Germain,Manchester City,False
+original,1,3,Napoli,Real Sociedad,False
+original,1,4,Lazio,Borussia Dortmund,False
+original,1,5,PSV Eindhoven,Barcelona,False
+original,1,6,Inter Milan,Bayern Munich,False
+original,1,7,Copenhagen,Atletico Madrid,False
+original,1,8,RB Leipzig,Real Madrid,False
+original,2,1,Inter Milan,Manchester City,False
+original,2,2,Porto,Borussia Dortmund,False
+original,2,3,Lazio,Arsenal,False
+original,2,4,RB Leipzig,Real Sociedad,False
+original,2,5,Paris Saint-Germain,Bayern Munich,False
+original,2,6,PSV Eindhoven,Barcelona,False
+original,2,7,Napoli,Atletico Madrid,False
+original,2,8,Copenhagen,Real Madrid,False
+original,3,1,Paris Saint-Germain,Real Sociedad,False
+original,3,2,Napoli,Atletico Madrid,False
+original,3,3,PSV Eindhoven,Borussia Dortmund,False
+original,3,4,RB Leipzig,Real Madrid,False
+original,3,5,Lazio,Arsenal,False
+original,3,6,Inter Milan,Bayern Munich,False
+original,3,7,Copenhagen,Barcelona,False
+original,3,8,Porto,Manchester City,False
+original,4,1,Lazio,Barcelona,False
+original,4,2,Paris Saint-Germain,Real Madrid,False
+original,4,3,RB Leipzig,Atletico Madrid,False
+original,4,4,Inter Milan,Bayern Munich,False
+original,4,5,Napoli,Real Sociedad,False
+original,4,6,Copenhagen,Borussia Dortmund,False
+original,4,7,Porto,Arsenal,False
+original,4,8,PSV Eindhoven,Manchester City,False
+original,5,1,Porto,Atletico Madrid,False
+original,5,2,RB Leipzig,Real Madrid,False
+original,5,3,Napoli,Borussia Dortmund,False
+original,5,4,Paris Saint-Germain,Real Sociedad,False
+original,5,5,Inter Milan,Barcelona,False
+original,5,6,Copenhagen,Arsenal,False
+original,5,7,Lazio,Bayern Munich,False
+original,5,8,PSV Eindhoven,Manchester City,False
+modified,1,1,Porto,Arsenal,False
+modified,1,2,Paris Saint-Germain,Manchester City,False
+modified,1,3,Napoli,Real Sociedad,False
+modified,1,4,Lazio,Borussia Dortmund,False
+modified,1,5,PSV Eindhoven,Barcelona,False
+modified,1,6,RB Leipzig,Bayern Munich,True
+modified,1,7,Inter Milan,Atletico Madrid,False
+modified,1,8,Copenhagen,Real Madrid,False
+modified,2,1,Paris Saint-Germain,Atletico Madrid,False
+modified,2,2,Copenhagen,Barcelona,False
+modified,2,3,Napoli,Borussia Dortmund,False
+modified,2,4,Inter Milan,Manchester City,False
+modified,2,5,Lazio,Real Madrid,False
+modified,2,6,PSV Eindhoven,Real Sociedad,False
+modified,2,7,Porto,Arsenal,False
+modified,2,8,RB Leipzig,Bayern Munich,True
+modified,3,1,Paris Saint-Germain,Real Sociedad,False
+modified,3,2,Napoli,Atletico Madrid,False
+modified,3,3,PSV Eindhoven,Borussia Dortmund,False
+modified,3,4,RB Leipzig,Bayern Munich,True
+modified,3,5,Lazio,Real Madrid,False
+modified,3,6,Inter Milan,Arsenal,False
+modified,3,7,Copenhagen,Barcelona,False
+modified,3,8,Porto,Manchester City,False
+modified,4,1,Lazio,Barcelona,False
+modified,4,2,Paris Saint-Germain,Real Madrid,False
+modified,4,3,RB Leipzig,Borussia Dortmund,True
+modified,4,4,Porto,Bayern Munich,False
+modified,4,5,Napoli,Real Sociedad,False
+modified,4,6,Copenhagen,Atletico Madrid,False
+modified,4,7,Inter Milan,Arsenal,False
+modified,4,8,PSV Eindhoven,Manchester City,False
+modified,5,1,Porto,Atletico Madrid,False
+modified,5,2,RB Leipzig,Bayern Munich,True
+modified,5,3,Napoli,Manchester City,False
+modified,5,4,Paris Saint-Germain,Real Sociedad,False
+modified,5,5,Inter Milan,Barcelona,False
+modified,5,6,Copenhagen,Borussia Dortmund,False
+modified,5,7,PSV Eindhoven,Real Madrid,False
+modified,5,8,Lazio,Arsenal,False

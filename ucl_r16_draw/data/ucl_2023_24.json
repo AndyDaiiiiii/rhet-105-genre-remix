@@ -1,0 +1,33 @@
+{
+  "label": "UEFA Champions League 2023/24 Round of 16 (last season of the old format)",
+  "notes": "Coefficients are APPROXIMATE 5-year UEFA club coefficients around the time of the draw, included only to rank clubs for the 'big clash' / balance metrics. Replace them with official values if you need precision.",
+  "teams": [
+    {"name": "Bayern Munich",   "association": "GER", "group": "A", "position": "winner",    "coefficient": 136.0},
+    {"name": "Arsenal",         "association": "ENG", "group": "B", "position": "winner",    "coefficient": 72.0},
+    {"name": "Real Madrid",     "association": "ESP", "group": "C", "position": "winner",    "coefficient": 121.0},
+    {"name": "Real Sociedad",   "association": "ESP", "group": "D", "position": "winner",    "coefficient": 53.0},
+    {"name": "Atletico Madrid", "association": "ESP", "group": "E", "position": "winner",    "coefficient": 89.0},
+    {"name": "Borussia Dortmund","association": "GER","group": "F", "position": "winner",    "coefficient": 86.0},
+    {"name": "Manchester City", "association": "ENG", "group": "G", "position": "winner",    "coefficient": 145.0},
+    {"name": "Barcelona",       "association": "ESP", "group": "H", "position": "winner",    "coefficient": 98.0},
+
+    {"name": "Copenhagen",      "association": "DEN", "group": "A", "position": "runner_up", "coefficient": 40.0},
+    {"name": "PSV Eindhoven",   "association": "NED", "group": "B", "position": "runner_up", "coefficient": 51.0},
+    {"name": "Napoli",          "association": "ITA", "group": "C", "position": "runner_up", "coefficient": 66.0},
+    {"name": "Inter Milan",     "association": "ITA", "group": "D", "position": "runner_up", "coefficient": 89.0},
+    {"name": "Lazio",           "association": "ITA", "group": "E", "position": "runner_up", "coefficient": 54.0},
+    {"name": "Paris Saint-Germain","association": "FRA","group": "F","position": "runner_up", "coefficient": 112.0},
+    {"name": "RB Leipzig",      "association": "GER", "group": "G", "position": "runner_up", "coefficient": 97.0},
+    {"name": "Porto",           "association": "POR", "group": "H", "position": "runner_up", "coefficient": 85.0}
+  ],
+  "actual_draw": [
+    ["Porto", "Arsenal"],
+    ["Napoli", "Barcelona"],
+    ["Paris Saint-Germain", "Real Sociedad"],
+    ["Inter Milan", "Atletico Madrid"],
+    ["PSV Eindhoven", "Borussia Dortmund"],
+    ["Lazio", "Bayern Munich"],
+    ["Copenhagen", "Manchester City"],
+    ["RB Leipzig", "Real Madrid"]
+  ]
+}

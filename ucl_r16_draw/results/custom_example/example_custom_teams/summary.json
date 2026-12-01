@@ -1,0 +1,190 @@
+{
+  "season": "example_custom_teams",
+  "config": {
+    "sims": 100000,
+    "seed": 2024,
+    "exception_limit": 1,
+    "exception_mode": "at_most",
+    "big_top_n": 6
+  },
+  "original": {
+    "rules": "Original old rules: winners v runners-up; no same-group ties; no same-association ties",
+    "valid_brackets_total": 2616,
+    "valid_brackets_by_same_assoc_ties": {
+      "0": 2616
+    },
+    "distinct_brackets_seen_in_simulation": 2616,
+    "p_same_association_tie_in_draw": 0.0,
+    "same_association_ties_dist_exact": {
+      "0": 1.0000000000000002
+    },
+    "same_association_tie_probabilities": [],
+    "big_club_definition": "top 6 coefficients among the 16 clubs",
+    "big_clubs": [
+      "Club A2",
+      "Club B2",
+      "Club A1",
+      "Club B1",
+      "Club C1",
+      "Club D1"
+    ],
+    "expected_big_clashes_per_draw": 0.7573812244015827,
+    "p_at_least_one_big_clash_mc": 0.66553,
+    "big_clashes_per_draw_dist_mc": {
+      "0": 0.33447,
+      "1": 0.57681,
+      "2": 0.08872
+    },
+    "expected_mean_coefficient_gap_per_tie": 35.37172702476585,
+    "mean_coefficient_gap_sd_across_draws_mc": 4.39402802231806,
+    "mean_opponent_entropy_bits": 2.4648290919927263,
+    "possible_opponents_per_runner_up": {
+      "Club A2": 5,
+      "Club B2": 5,
+      "Club C2": 6,
+      "Club D2": 6,
+      "Club E2": 5,
+      "Club F2": 7,
+      "Club G2": 6,
+      "Club H2": 5
+    },
+    "expected_opponent_coefficient": {
+      "Club A2": 77.9829856062235,
+      "Club B2": 75.51717478309328,
+      "Club C2": 84.145202791571,
+      "Club D2": 84.145202791571,
+      "Club E2": 83.3861638298536,
+      "Club F2": 89.40200730609028,
+      "Club G2": 92.54163966681814,
+      "Club H2": 92.87962322477978,
+      "Club A1": 47.548740418519365,
+      "Club B1": 54.916702157658754,
+      "Club C1": 58.892827693317656,
+      "Club D1": 58.892827693317656,
+      "Club E1": 66.50524665209066,
+      "Club F1": 59.82145343577293,
+      "Club G1": 66.25942689155791,
+      "Club H1": 67.16277505776532
+    },
+    "max_abs_error_exact_vs_mc": 0.003588193374153281
+  },
+  "modified": {
+    "rules": "Modified rules (at most 1 same-association tie): winners v runners-up; no same-group ties; at most 1 same-association tie(s) allowed",
+    "valid_brackets_total": 7668,
+    "valid_brackets_by_same_assoc_ties": {
+      "0": 2616,
+      "1": 5052
+    },
+    "distinct_brackets_seen_in_simulation": 7665,
+    "p_same_association_tie_in_draw": 0.8086670075361769,
+    "same_association_ties_dist_exact": {
+      "1": 0.8086670075361769,
+      "0": 0.19133299246382307
+    },
+    "same_association_tie_probabilities": [
+      {
+        "runner_up": "Club A2",
+        "winner": "Club B1",
+        "probability": 0.07883032302817738
+      },
+      {
+        "runner_up": "Club B2",
+        "winner": "Club A1",
+        "probability": 0.07882128598885943
+      },
+      {
+        "runner_up": "Club A2",
+        "winner": "Club G1",
+        "probability": 0.07719003335185523
+      },
+      {
+        "runner_up": "Club E2",
+        "winner": "Club A1",
+        "probability": 0.076854663795863
+      },
+      {
+        "runner_up": "Club B2",
+        "winner": "Club F1",
+        "probability": 0.07652678716323234
+      },
+      {
+        "runner_up": "Club H2",
+        "winner": "Club B1",
+        "probability": 0.07590153594093102
+      },
+      {
+        "runner_up": "Club E2",
+        "winner": "Club F1",
+        "probability": 0.0747970957631843
+      },
+      {
+        "runner_up": "Club H2",
+        "winner": "Club G1",
+        "probability": 0.07450297583898015
+      },
+      {
+        "runner_up": "Club G2",
+        "winner": "Club E1",
+        "probability": 0.06595127483611225
+      },
+      {
+        "runner_up": "Club C2",
+        "winner": "Club D1",
+        "probability": 0.06464551591449275
+      },
+      {
+        "runner_up": "Club D2",
+        "winner": "Club C1",
+        "probability": 0.06464551591449275
+      }
+    ],
+    "big_club_definition": "top 6 coefficients among the 16 clubs",
+    "big_clubs": [
+      "Club A2",
+      "Club B2",
+      "Club A1",
+      "Club B1",
+      "Club C1",
+      "Club D1"
+    ],
+    "expected_big_clashes_per_draw": 0.8167044624818893,
+    "p_at_least_one_big_clash_mc": 0.68807,
+    "big_clashes_per_draw_dist_mc": {
+      "0": 0.31193,
+      "1": 0.56206,
+      "2": 0.12601
+    },
+    "expected_mean_coefficient_gap_per_tie": 35.07180686194981,
+    "mean_coefficient_gap_sd_across_draws_mc": 4.490597015110075,
+    "mean_opponent_entropy_bits": 2.7526741562362247,
+    "possible_opponents_per_runner_up": {
+      "Club A2": 7,
+      "Club B2": 7,
+      "Club C2": 7,
+      "Club D2": 7,
+      "Club E2": 7,
+      "Club F2": 7,
+      "Club G2": 7,
+      "Club H2": 7
+    },
+    "expected_opponent_coefficient": {
+      "Club A2": 79.09971977556401,
+      "Club B2": 78.89528637242577,
+      "Club C2": 83.2491804678572,
+      "Club D2": 83.89563562700214,
+      "Club E2": 84.67549234217977,
+      "Club F2": 88.37271245674096,
+      "Club G2": 90.50860211094448,
+      "Club H2": 91.30337084728659,
+      "Club A1": 51.761730618949066,
+      "Club B1": 55.81168777967503,
+      "Club C1": 58.06429564054636,
+      "Club D1": 58.71075079969129,
+      "Club E1": 63.64576565810123,
+      "Club F1": 61.006414046043545,
+      "Club G1": 64.86185808318044,
+      "Club H1": 66.13749737381372
+    },
+    "max_abs_error_exact_vs_mc": 0.0023687457599637918
+  }
+}

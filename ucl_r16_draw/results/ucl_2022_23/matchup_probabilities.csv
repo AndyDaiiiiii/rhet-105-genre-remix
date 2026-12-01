@@ -1,0 +1,57 @@
+runner_up,runner_up_assoc,winner,winner_assoc,same_association,p_original_exact,p_original_montecarlo,p_modified_exact,p_modified_montecarlo,delta_exact
+Liverpool,ENG,Porto,POR,False,0.207988,0.20734,0.17777,0.1763,-0.030218
+Liverpool,ENG,Bayern Munich,GER,False,0.371212,0.37195,0.187895,0.18903,-0.183317
+Liverpool,ENG,Tottenham Hotspur,ENG,True,0.0,0.0,0.092834,0.09138,0.092834
+Liverpool,ENG,Chelsea,ENG,True,0.0,0.0,0.092613,0.09261,0.092613
+Liverpool,ENG,Real Madrid,ESP,False,0.212812,0.21241,0.178283,0.17846,-0.034529
+Liverpool,ENG,Manchester City,ENG,True,0.0,0.0,0.092834,0.09281,0.092834
+Liverpool,ENG,Benfica,POR,False,0.207988,0.2083,0.17777,0.17941,-0.030218
+Club Brugge,BEL,Napoli,ITA,False,0.171101,0.17093,0.156206,0.15479,-0.014895
+Club Brugge,BEL,Bayern Munich,GER,False,0.194641,0.19433,0.178775,0.18,-0.015866
+Club Brugge,BEL,Tottenham Hotspur,ENG,False,0.138776,0.13767,0.138697,0.1369,-7.9e-05
+Club Brugge,BEL,Chelsea,ENG,False,0.139012,0.13758,0.140113,0.13967,0.001101
+Club Brugge,BEL,Real Madrid,ESP,False,0.109828,0.11081,0.124552,0.12508,0.014724
+Club Brugge,BEL,Manchester City,ENG,False,0.138776,0.14111,0.138697,0.13941,-7.9e-05
+Club Brugge,BEL,Benfica,POR,False,0.107866,0.10757,0.122959,0.12415,0.015093
+Inter Milan,ITA,Napoli,ITA,True,0.0,0.0,0.089395,0.09023,0.089395
+Inter Milan,ITA,Porto,POR,False,0.142229,0.14206,0.142332,0.14111,0.000103
+Inter Milan,ITA,Tottenham Hotspur,ENG,False,0.188898,0.1901,0.158891,0.15812,-0.030007
+Inter Milan,ITA,Chelsea,ENG,False,0.19077,0.19002,0.162282,0.16341,-0.028488
+Inter Milan,ITA,Real Madrid,ESP,False,0.146976,0.14686,0.145877,0.14797,-0.001099
+Inter Milan,ITA,Manchester City,ENG,False,0.188898,0.18812,0.158891,0.15872,-0.030007
+Inter Milan,ITA,Benfica,POR,False,0.142229,0.14284,0.142332,0.14044,0.000103
+Eintracht Frankfurt,GER,Napoli,ITA,False,0.222193,0.22307,0.171108,0.17138,-0.051085
+Eintracht Frankfurt,GER,Porto,POR,False,0.13745,0.13757,0.140524,0.13954,0.003074
+Eintracht Frankfurt,GER,Bayern Munich,GER,True,0.0,0.0,0.089872,0.08978,0.089872
+Eintracht Frankfurt,GER,Chelsea,ENG,False,0.179451,0.17932,0.155918,0.15746,-0.023533
+Eintracht Frankfurt,GER,Real Madrid,ESP,False,0.142019,0.14189,0.144418,0.14311,0.002399
+Eintracht Frankfurt,GER,Manchester City,ENG,False,0.181436,0.18154,0.157635,0.15764,-0.023801
+Eintracht Frankfurt,GER,Benfica,POR,False,0.13745,0.13661,0.140524,0.14109,0.003074
+AC Milan,ITA,Napoli,ITA,True,0.0,0.0,0.085993,0.0851,0.085993
+AC Milan,ITA,Porto,POR,False,0.133968,0.13335,0.136232,0.13701,0.002264
+AC Milan,ITA,Bayern Munich,GER,False,0.239505,0.23963,0.186585,0.18271,-0.05292
+AC Milan,ITA,Tottenham Hotspur,ENG,False,0.178021,0.17825,0.158529,0.16145,-0.019492
+AC Milan,ITA,Real Madrid,ESP,False,0.136517,0.13658,0.137899,0.13676,0.001382
+AC Milan,ITA,Manchester City,ENG,False,0.178021,0.17783,0.158529,0.15916,-0.019492
+AC Milan,ITA,Benfica,POR,False,0.133968,0.13436,0.136232,0.13781,0.002264
+RB Leipzig,GER,Napoli,ITA,False,0.213412,0.21385,0.169985,0.17093,-0.043427
+RB Leipzig,GER,Porto,POR,False,0.133048,0.13404,0.139658,0.14089,0.00661
+RB Leipzig,GER,Bayern Munich,GER,True,0.0,0.0,0.088227,0.08788,0.088227
+RB Leipzig,GER,Tottenham Hotspur,ENG,False,0.174094,0.17197,0.154716,0.15541,-0.019378
+RB Leipzig,GER,Chelsea,ENG,False,0.172304,0.17367,0.153042,0.15249,-0.019262
+RB Leipzig,GER,Manchester City,ENG,False,0.174094,0.17406,0.154716,0.15474,-0.019378
+RB Leipzig,GER,Benfica,POR,False,0.133048,0.13241,0.139658,0.13766,0.00661
+Borussia Dortmund,GER,Napoli,ITA,False,0.222193,0.22112,0.171108,0.17092,-0.051085
+Borussia Dortmund,GER,Porto,POR,False,0.13745,0.13804,0.140524,0.14123,0.003074
+Borussia Dortmund,GER,Bayern Munich,GER,True,0.0,0.0,0.089872,0.09054,0.089872
+Borussia Dortmund,GER,Tottenham Hotspur,ENG,False,0.181436,0.18267,0.157635,0.15826,-0.023801
+Borussia Dortmund,GER,Chelsea,ENG,False,0.179451,0.17937,0.155918,0.1546,-0.023533
+Borussia Dortmund,GER,Real Madrid,ESP,False,0.142019,0.14089,0.144418,0.14501,0.002399
+Borussia Dortmund,GER,Benfica,POR,False,0.13745,0.13791,0.140524,0.13944,0.003074
+Paris Saint-Germain,FRA,Napoli,ITA,False,0.171101,0.17103,0.156206,0.15665,-0.014895
+Paris Saint-Germain,FRA,Porto,POR,False,0.107866,0.1076,0.122959,0.12392,0.015093
+Paris Saint-Germain,FRA,Bayern Munich,GER,False,0.194641,0.19409,0.178775,0.18006,-0.015866
+Paris Saint-Germain,FRA,Tottenham Hotspur,ENG,False,0.138776,0.13934,0.138697,0.13848,-7.9e-05
+Paris Saint-Germain,FRA,Chelsea,ENG,False,0.139012,0.14004,0.140113,0.13976,0.001101
+Paris Saint-Germain,FRA,Real Madrid,ESP,False,0.109828,0.11056,0.124552,0.12361,0.014724
+Paris Saint-Germain,FRA,Manchester City,ENG,False,0.138776,0.13734,0.138697,0.13752,-7.9e-05

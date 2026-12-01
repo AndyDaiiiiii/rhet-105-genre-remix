@@ -1,0 +1,144 @@
+{
+  "season": "UEFA Champions League 2023/24 Round of 16 (last season of the old format)",
+  "config": {
+    "sims": 100000,
+    "seed": 2024,
+    "exception_limit": 1,
+    "exception_mode": "exactly",
+    "big_top_n": 6
+  },
+  "original": {
+    "rules": "Original old rules: winners v runners-up; no same-group ties; no same-association ties",
+    "valid_brackets_total": 10595,
+    "valid_brackets_by_same_assoc_ties": {
+      "0": 10595
+    },
+    "distinct_brackets_seen_in_simulation": 10594,
+    "p_same_association_tie_in_draw": 0.0,
+    "same_association_ties_dist_exact": {
+      "0": 1.0000000000000002
+    },
+    "same_association_tie_probabilities": [],
+    "big_club_definition": "top 6 coefficients among the 16 clubs",
+    "big_clubs": [
+      "Paris Saint-Germain",
+      "RB Leipzig",
+      "Bayern Munich",
+      "Real Madrid",
+      "Manchester City",
+      "Barcelona"
+    ],
+    "expected_big_clashes_per_draw": 0.9923329046764224,
+    "p_at_least_one_big_clash_mc": 0.79495,
+    "big_clashes_per_draw_dist_mc": {
+      "0": 0.20505,
+      "1": 0.60078,
+      "2": 0.19417
+    },
+    "expected_mean_coefficient_gap_per_tie": 36.853330027964226,
+    "mean_coefficient_gap_sd_across_draws_mc": 5.865085271106667,
+    "mean_opponent_entropy_bits": 2.740689940361353,
+    "possible_opponents_per_runner_up": {
+      "Copenhagen": 7,
+      "PSV Eindhoven": 7,
+      "Napoli": 7,
+      "Inter Milan": 7,
+      "Lazio": 7,
+      "Paris Saint-Germain": 7,
+      "RB Leipzig": 5,
+      "Porto": 7
+    },
+    "expected_opponent_coefficient": {
+      "Copenhagen": 95.11291085387226,
+      "PSV Eindhoven": 104.83276235904563,
+      "Napoli": 98.36204363752151,
+      "Inter Milan": 107.34181655718763,
+      "Lazio": 102.58781912912903,
+      "Paris Saint-Germain": 103.7633276911315,
+      "RB Leipzig": 86.60000000000049,
+      "Porto": 101.39931977211438,
+      "Bayern Munich": 76.43935848004334,
+      "Arsenal": 78.87944515887297,
+      "Real Madrid": 76.89861289718192,
+      "Real Sociedad": 73.86133676258895,
+      "Atletico Madrid": 78.48327870653476,
+      "Borussia Dortmund": 63.9827582343895,
+      "Manchester City": 71.06565106135051,
+      "Barcelona": 74.3895586990399
+    },
+    "max_abs_error_exact_vs_mc": 0.002665484112737454
+  },
+  "modified": {
+    "rules": "Modified rules (exactly 1 same-association tie): winners v runners-up; no same-group ties; exactly 1 same-association tie(s) allowed",
+    "valid_brackets_total": 4238,
+    "valid_brackets_by_same_assoc_ties": {
+      "0": 0,
+      "1": 4238
+    },
+    "distinct_brackets_seen_in_simulation": 4238,
+    "p_same_association_tie_in_draw": 1.0,
+    "same_association_ties_dist_exact": {
+      "1": 1.0
+    },
+    "same_association_tie_probabilities": [
+      {
+        "runner_up": "RB Leipzig",
+        "winner": "Bayern Munich",
+        "probability": 0.49999999999999994
+      },
+      {
+        "runner_up": "RB Leipzig",
+        "winner": "Borussia Dortmund",
+        "probability": 0.49999999999999994
+      }
+    ],
+    "big_club_definition": "top 6 coefficients among the 16 clubs",
+    "big_clubs": [
+      "Paris Saint-Germain",
+      "RB Leipzig",
+      "Bayern Munich",
+      "Real Madrid",
+      "Manchester City",
+      "Barcelona"
+    ],
+    "expected_big_clashes_per_draw": 1.027831362703808,
+    "p_at_least_one_big_clash_mc": 0.7829200000000001,
+    "big_clashes_per_draw_dist_mc": {
+      "0": 0.21708,
+      "1": 0.54106,
+      "2": 0.24186
+    },
+    "expected_mean_coefficient_gap_per_tie": 35.794239391697346,
+    "mean_coefficient_gap_sd_across_draws_mc": 5.540671810614204,
+    "mean_opponent_entropy_bits": 2.538750057296947,
+    "possible_opponents_per_runner_up": {
+      "Copenhagen": 7,
+      "PSV Eindhoven": 7,
+      "Napoli": 7,
+      "Inter Milan": 7,
+      "Lazio": 7,
+      "Paris Saint-Germain": 7,
+      "RB Leipzig": 2,
+      "Porto": 7
+    },
+    "expected_opponent_coefficient": {
+      "Copenhagen": 94.39915734498119,
+      "PSV Eindhoven": 101.75442807427176,
+      "Napoli": 93.36047194552391,
+      "Inter Milan": 105.00922738950034,
+      "Lazio": 98.84223921327744,
+      "Paris Saint-Germain": 98.33398386322058,
+      "RB Leipzig": 110.99999999999997,
+      "Porto": 97.30049216922173,
+      "Bayern Munich": 86.38395080568567,
+      "Arsenal": 74.28694772882673,
+      "Real Madrid": 71.7173693220672,
+      "Real Sociedad": 67.77734909836926,
+      "Atletico Madrid": 73.7730320474748,
+      "Borussia Dortmund": 80.71780061942073,
+      "Manchester City": 70.88098037131489,
+      "Barcelona": 68.46257000683846
+    },
+    "max_abs_error_exact_vs_mc": 0.002595227117301313
+  }
+}

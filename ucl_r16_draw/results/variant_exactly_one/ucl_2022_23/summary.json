@@ -1,0 +1,174 @@
+{
+  "season": "UEFA Champions League 2022/23 Round of 16",
+  "config": {
+    "sims": 100000,
+    "seed": 2024,
+    "exception_limit": 1,
+    "exception_mode": "exactly",
+    "big_top_n": 6
+  },
+  "original": {
+    "rules": "Original old rules: winners v runners-up; no same-group ties; no same-association ties",
+    "valid_brackets_total": 3876,
+    "valid_brackets_by_same_assoc_ties": {
+      "0": 3876
+    },
+    "distinct_brackets_seen_in_simulation": 3876,
+    "p_same_association_tie_in_draw": 0.0,
+    "same_association_ties_dist_exact": {
+      "0": 1.0
+    },
+    "same_association_tie_probabilities": [],
+    "big_club_definition": "top 6 coefficients among the 16 clubs",
+    "big_clubs": [
+      "Liverpool",
+      "Paris Saint-Germain",
+      "Bayern Munich",
+      "Chelsea",
+      "Real Madrid",
+      "Manchester City"
+    ],
+    "expected_big_clashes_per_draw": 1.1662818969234476,
+    "p_at_least_one_big_clash_mc": 0.86487,
+    "big_clashes_per_draw_dist_mc": {
+      "0": 0.13513,
+      "1": 0.56335,
+      "2": 0.30152
+    },
+    "expected_mean_coefficient_gap_per_tie": 36.73228949250386,
+    "mean_coefficient_gap_sd_across_draws_mc": 7.715666342064357,
+    "mean_opponent_entropy_bits": 2.5390358195747265,
+    "possible_opponents_per_runner_up": {
+      "Liverpool": 4,
+      "Club Brugge": 7,
+      "Inter Milan": 6,
+      "Eintracht Frankfurt": 6,
+      "AC Milan": 6,
+      "RB Leipzig": 6,
+      "Borussia Dortmund": 6,
+      "Paris Saint-Germain": 7
+    },
+    "expected_opponent_coefficient": {
+      "Liverpool": 106.51182785737407,
+      "Club Brugge": 106.77494128910891,
+      "Inter Milan": 102.43617394175145,
+      "Eintracht Frankfurt": 99.75163548113846,
+      "AC Milan": 107.22426103481592,
+      "RB Leipzig": 93.87048652298101,
+      "Borussia Dortmund": 90.49841662063925,
+      "Paris Saint-Germain": 108.93225725219258,
+      "Napoli": 76.65858107732495,
+      "Porto": 84.72008836950859,
+      "Bayern Munich": 90.76478809985046,
+      "Tottenham Hotspur": 70.78197849625661,
+      "Chelsea": 74.82447367241187,
+      "Real Madrid": 81.30437759496778,
+      "Manchester City": 67.69757220942353,
+      "Benfica": 78.24814048025738
+    },
+    "max_abs_error_exact_vs_mc": 0.002334064747306047
+  },
+  "modified": {
+    "rules": "Modified rules (exactly 1 same-association tie): winners v runners-up; no same-group ties; exactly 1 same-association tie(s) allowed",
+    "valid_brackets_total": 5942,
+    "valid_brackets_by_same_assoc_ties": {
+      "0": 0,
+      "1": 5942
+    },
+    "distinct_brackets_seen_in_simulation": 5942,
+    "p_same_association_tie_in_draw": 1.0,
+    "same_association_ties_dist_exact": {
+      "1": 0.9999999999999997
+    },
+    "same_association_tie_probabilities": [
+      {
+        "runner_up": "Inter Milan",
+        "winner": "Napoli",
+        "probability": 0.13983088123182902
+      },
+      {
+        "runner_up": "AC Milan",
+        "winner": "Napoli",
+        "probability": 0.1289182447137449
+      },
+      {
+        "runner_up": "Liverpool",
+        "winner": "Tottenham Hotspur",
+        "probability": 0.12466156847929324
+      },
+      {
+        "runner_up": "Liverpool",
+        "winner": "Manchester City",
+        "probability": 0.12466156847929313
+      },
+      {
+        "runner_up": "Liverpool",
+        "winner": "Chelsea",
+        "probability": 0.1237550118963059
+      },
+      {
+        "runner_up": "Borussia Dortmund",
+        "winner": "Bayern Munich",
+        "probability": 0.12034564352357555
+      },
+      {
+        "runner_up": "Eintracht Frankfurt",
+        "winner": "Bayern Munich",
+        "probability": 0.12034564352357549
+      },
+      {
+        "runner_up": "RB Leipzig",
+        "winner": "Bayern Munich",
+        "probability": 0.11748143815238846
+      }
+    ],
+    "big_club_definition": "top 6 coefficients among the 16 clubs",
+    "big_clubs": [
+      "Liverpool",
+      "Paris Saint-Germain",
+      "Bayern Munich",
+      "Chelsea",
+      "Real Madrid",
+      "Manchester City"
+    ],
+    "expected_big_clashes_per_draw": 1.1237186412110187,
+    "p_at_least_one_big_clash_mc": 0.82886,
+    "big_clashes_per_draw_dist_mc": {
+      "0": 0.17114,
+      "1": 0.53144,
+      "2": 0.29742
+    },
+    "expected_mean_coefficient_gap_per_tie": 37.11466585154144,
+    "mean_coefficient_gap_sd_across_draws_mc": 7.709631063884407,
+    "mean_opponent_entropy_bits": 2.801147172293226,
+    "possible_opponents_per_runner_up": {
+      "Liverpool": 7,
+      "Club Brugge": 7,
+      "Inter Milan": 7,
+      "Eintracht Frankfurt": 7,
+      "AC Milan": 7,
+      "RB Leipzig": 7,
+      "Borussia Dortmund": 7,
+      "Paris Saint-Germain": 7
+    },
+    "expected_opponent_coefficient": {
+      "Liverpool": 103.24743246406764,
+      "Club Brugge": 106.37372562664572,
+      "Inter Milan": 97.39035258818814,
+      "Eintracht Frankfurt": 104.32377911259586,
+      "AC Milan": 100.82583755251737,
+      "RB Leipzig": 98.31030304403112,
+      "Borussia Dortmund": 96.55359119151822,
+      "Paris Saint-Germain": 108.97497842044089,
+      "Napoli": 70.7001308560101,
+      "Porto": 83.33134225453873,
+      "Bayern Munich": 77.92075944921385,
+      "Tottenham Hotspur": 79.24257678248449,
+      "Chelsea": 82.60278646127341,
+      "Real Madrid": 79.02230618120454,
+      "Manchester City": 76.65251414212523,
+      "Benfica": 75.52758387315342
+    },
+    "max_abs_error_exact_vs_mc": 0.003949734456042714
+  }
+}
