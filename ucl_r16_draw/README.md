@@ -7,6 +7,19 @@ same-association rule**.
 
 ---
 
+## Web app
+
+`app/index.html` is a self-contained interactive version (no build step and no
+server; open it in a browser). It runs the same draw engine in JavaScript:
+
+* **Two live draw boards.** Old rules and the modified rules are drawn with the same random balls, and the same-country tie is highlighted in gold.
+* **Controls.** Season picker, the **on/off toggle** for the one-tie exception, *At most one* / *Exactly one*, and the "big club" cut-off.
+* **Headline stats.** Exact odds of every same-country tie, and the full 8×8 probability matrix (with a *Change* view).
+* **Effects on clubs.** Who gets a harder or easier draw, and an in-browser Monte Carlo check.
+* **Your own teams.** Paste or upload your own CSV team list.
+
+---
+
 ## 1. The old Round of 16 draw rules (2003/04 – 2023/24)
 
 From 2003/04, when the second group stage was scrapped, until 2023/24, the R16
@@ -220,6 +233,7 @@ same balls produce under each rule set.
 
 ```
 ucl_r16_draw/
+├── app/index.html         # interactive web app (same engine in JS)
 ├── run_simulation.py      # CLI: runs both rule sets, writes all outputs
 ├── r16draw/
 │   ├── teams.py           # Team/Season model, JSON + CSV loaders, validation
