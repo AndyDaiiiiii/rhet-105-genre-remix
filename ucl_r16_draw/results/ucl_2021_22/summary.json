@@ -1,0 +1,168 @@
+{
+  "season": "UEFA Champions League 2021/22 Round of 16 (re-drawn after the software error)",
+  "config": {
+    "sims": 100000,
+    "seed": 2024,
+    "exception_limit": 1,
+    "exception_mode": "at_most",
+    "big_top_n": 6
+  },
+  "original": {
+    "rules": "Original old rules: winners v runners-up; no same-group ties; no same-association ties",
+    "valid_brackets_total": 4781,
+    "valid_brackets_by_same_assoc_ties": {
+      "0": 4781
+    },
+    "distinct_brackets_seen_in_simulation": 4781,
+    "p_same_association_tie_in_draw": 1.1102230246251565e-16,
+    "same_association_ties_dist_exact": {
+      "0": 0.9999999999999999
+    },
+    "same_association_tie_probabilities": [],
+    "big_club_definition": "top 6 coefficients among the 16 clubs",
+    "big_clubs": [
+      "Atletico Madrid",
+      "Manchester City",
+      "Liverpool",
+      "Real Madrid",
+      "Bayern Munich",
+      "Juventus"
+    ],
+    "expected_big_clashes_per_draw": 0.5113077161917077,
+    "p_at_least_one_big_clash_mc": 0.5102599999999999,
+    "big_clashes_per_draw_dist_mc": {
+      "0": 0.48974,
+      "1": 0.51026
+    },
+    "expected_mean_coefficient_gap_per_tie": 43.60923910616475,
+    "mean_coefficient_gap_sd_across_draws_mc": 6.275664745081187,
+    "mean_opponent_entropy_bits": 2.5834658198456046,
+    "possible_opponents_per_runner_up": {
+      "Paris Saint-Germain": 6,
+      "Atletico Madrid": 6,
+      "Sporting CP": 7,
+      "Inter Milan": 6,
+      "Benfica": 7,
+      "Villarreal": 6,
+      "Red Bull Salzburg": 7,
+      "Chelsea": 4
+    },
+    "expected_opponent_coefficient": {
+      "Paris Saint-Germain": 115.42897405401241,
+      "Atletico Madrid": 100.3587668495255,
+      "Sporting CP": 109.55168710655907,
+      "Inter Milan": 100.35876684952552,
+      "Benfica": 103.68671446118387,
+      "Villarreal": 103.16496463352688,
+      "Red Bull Salzburg": 116.90404459201368,
+      "Chelsea": 94.54608145365523,
+      "Manchester City": 69.29185003862953,
+      "Liverpool": 68.61064009885804,
+      "Ajax": 83.27174621258436,
+      "Real Madrid": 80.99740508999263,
+      "Bayern Munich": 82.36944272868048,
+      "Manchester United": 77.40339315539563,
+      "Lille": 77.84593173646395,
+      "Juventus": 80.20959093939697
+    },
+    "max_abs_error_exact_vs_mc": 0.003149001906639498
+  },
+  "modified": {
+    "rules": "Modified rules (at most 1 same-association tie): winners v runners-up; no same-group ties; at most 1 same-association tie(s) allowed",
+    "valid_brackets_total": 10929,
+    "valid_brackets_by_same_assoc_ties": {
+      "0": 4781,
+      "1": 6148
+    },
+    "distinct_brackets_seen_in_simulation": 10918,
+    "p_same_association_tie_in_draw": 0.6661912649458361,
+    "same_association_ties_dist_exact": {
+      "0": 0.33380873505416386,
+      "1": 0.6661912649458361
+    },
+    "same_association_tie_probabilities": [
+      {
+        "runner_up": "Chelsea",
+        "winner": "Manchester United",
+        "probability": 0.10342087836575371
+      },
+      {
+        "runner_up": "Chelsea",
+        "winner": "Liverpool",
+        "probability": 0.1034208783657537
+      },
+      {
+        "runner_up": "Chelsea",
+        "winner": "Manchester City",
+        "probability": 0.10307243321588987
+      },
+      {
+        "runner_up": "Atletico Madrid",
+        "winner": "Real Madrid",
+        "probability": 0.09162962447825555
+      },
+      {
+        "runner_up": "Villarreal",
+        "winner": "Real Madrid",
+        "probability": 0.09162962447825543
+      },
+      {
+        "runner_up": "Inter Milan",
+        "winner": "Juventus",
+        "probability": 0.08904586276321755
+      },
+      {
+        "runner_up": "Paris Saint-Germain",
+        "winner": "Lille",
+        "probability": 0.08397196327871702
+      }
+    ],
+    "big_club_definition": "top 6 coefficients among the 16 clubs",
+    "big_clubs": [
+      "Atletico Madrid",
+      "Manchester City",
+      "Liverpool",
+      "Real Madrid",
+      "Bayern Munich",
+      "Juventus"
+    ],
+    "expected_big_clashes_per_draw": 0.5479004249954644,
+    "p_at_least_one_big_clash_mc": 0.54871,
+    "big_clashes_per_draw_dist_mc": {
+      "0": 0.45129,
+      "1": 0.54871
+    },
+    "expected_mean_coefficient_gap_per_tie": 43.618123323463635,
+    "mean_coefficient_gap_sd_across_draws_mc": 6.592822388439886,
+    "mean_opponent_entropy_bits": 2.7907062656154022,
+    "possible_opponents_per_runner_up": {
+      "Paris Saint-Germain": 7,
+      "Atletico Madrid": 7,
+      "Sporting CP": 7,
+      "Inter Milan": 7,
+      "Benfica": 7,
+      "Villarreal": 7,
+      "Red Bull Salzburg": 7,
+      "Chelsea": 7
+    },
+    "expected_opponent_coefficient": {
+      "Paris Saint-Germain": 107.99898080587027,
+      "Atletico Madrid": 102.01830534660475,
+      "Sporting CP": 109.05869335967616,
+      "Inter Milan": 101.26358082111233,
+      "Benfica": 102.31968027507811,
+      "Villarreal": 104.36096837366368,
+      "Red Bull Salzburg": 116.54590570915302,
+      "Chelsea": 100.433885308852,
+      "Manchester City": 71.56109092061153,
+      "Liverpool": 71.27170293110068,
+      "Ajax": 81.89598860392807,
+      "Real Madrid": 80.23889194310492,
+      "Bayern Munich": 80.85921736014376,
+      "Manchester United": 78.61204708255201,
+      "Lille": 78.8812634523493,
+      "Juventus": 76.67979770621743
+    },
+    "max_abs_error_exact_vs_mc": 0.0030908344081068406
+  }
+}

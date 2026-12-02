@@ -1,0 +1,178 @@
+{
+  "season": "UEFA Champions League 2018/19 Round of 16",
+  "config": {
+    "sims": 100000,
+    "seed": 2024,
+    "exception_limit": 1,
+    "exception_mode": "at_most",
+    "big_top_n": 6
+  },
+  "original": {
+    "rules": "Original old rules: winners v runners-up; no same-group ties; no same-association ties",
+    "valid_brackets_total": 3694,
+    "valid_brackets_by_same_assoc_ties": {
+      "0": 3694
+    },
+    "distinct_brackets_seen_in_simulation": 3694,
+    "p_same_association_tie_in_draw": 0.0,
+    "same_association_ties_dist_exact": {
+      "0": 1.0
+    },
+    "same_association_tie_probabilities": [],
+    "big_club_definition": "top 6 coefficients among the 16 clubs",
+    "big_clubs": [
+      "Atletico Madrid",
+      "Barcelona",
+      "Paris Saint-Germain",
+      "Bayern Munich",
+      "Real Madrid",
+      "Juventus"
+    ],
+    "expected_big_clashes_per_draw": 0.5546047236611724,
+    "p_at_least_one_big_clash_mc": 0.55394,
+    "big_clashes_per_draw_dist_mc": {
+      "0": 0.44606,
+      "1": 0.55394
+    },
+    "expected_mean_coefficient_gap_per_tie": 49.583441310166116,
+    "mean_coefficient_gap_sd_across_draws_mc": 3.9207722821088296,
+    "mean_opponent_entropy_bits": 2.533122021638024,
+    "possible_opponents_per_runner_up": {
+      "Atletico Madrid": 5,
+      "Tottenham Hotspur": 6,
+      "Liverpool": 6,
+      "Schalke 04": 5,
+      "Ajax": 7,
+      "Lyon": 6,
+      "Roma": 6,
+      "Manchester United": 6
+    },
+    "expected_opponent_coefficient": {
+      "Atletico Madrid": 110.66623475933486,
+      "Tottenham Hotspur": 118.33788525214466,
+      "Liverpool": 122.66953138888658,
+      "Schalke 04": 121.72395125383062,
+      "Ajax": 113.62636459868925,
+      "Lyon": 122.66953138888663,
+      "Roma": 107.54964573928001,
+      "Manchester United": 118.75685561894605,
+      "Borussia Dortmund": 65.8647123198669,
+      "Barcelona": 64.94378230074469,
+      "Paris Saint-Germain": 82.16860897243845,
+      "Porto": 77.98686480004214,
+      "Bayern Munich": 78.96323398939595,
+      "Manchester City": 86.12724687758214,
+      "Real Madrid": 65.46469060477096,
+      "Juventus": 76.48086013515781
+    },
+    "max_abs_error_exact_vs_mc": 0.002226548622100727
+  },
+  "modified": {
+    "rules": "Modified rules (at most 1 same-association tie): winners v runners-up; no same-group ties; at most 1 same-association tie(s) allowed",
+    "valid_brackets_total": 9221,
+    "valid_brackets_by_same_assoc_ties": {
+      "0": 3694,
+      "1": 5527
+    },
+    "distinct_brackets_seen_in_simulation": 9219,
+    "p_same_association_tie_in_draw": 0.7361468183297947,
+    "same_association_ties_dist_exact": {
+      "1": 0.7361468183297946,
+      "0": 0.26385318167020533
+    },
+    "same_association_tie_probabilities": [
+      {
+        "runner_up": "Liverpool",
+        "winner": "Manchester City",
+        "probability": 0.08883560719491058
+      },
+      {
+        "runner_up": "Tottenham Hotspur",
+        "winner": "Manchester City",
+        "probability": 0.08862185150207405
+      },
+      {
+        "runner_up": "Manchester United",
+        "winner": "Manchester City",
+        "probability": 0.0884477479757243
+      },
+      {
+        "runner_up": "Atletico Madrid",
+        "winner": "Barcelona",
+        "probability": 0.08016027471991516
+      },
+      {
+        "runner_up": "Atletico Madrid",
+        "winner": "Real Madrid",
+        "probability": 0.07990350955621914
+      },
+      {
+        "runner_up": "Schalke 04",
+        "winner": "Borussia Dortmund",
+        "probability": 0.07946837894866438
+      },
+      {
+        "runner_up": "Schalke 04",
+        "winner": "Bayern Munich",
+        "probability": 0.07836603273857974
+      },
+      {
+        "runner_up": "Lyon",
+        "winner": "Paris Saint-Germain",
+        "probability": 0.07757641629389295
+      },
+      {
+        "runner_up": "Roma",
+        "winner": "Juventus",
+        "probability": 0.07476699939981592
+      }
+    ],
+    "big_club_definition": "top 6 coefficients among the 16 clubs",
+    "big_clubs": [
+      "Atletico Madrid",
+      "Barcelona",
+      "Paris Saint-Germain",
+      "Bayern Munich",
+      "Real Madrid",
+      "Juventus"
+    ],
+    "expected_big_clashes_per_draw": 0.6540434488748418,
+    "p_at_least_one_big_clash_mc": 0.6553100000000001,
+    "big_clashes_per_draw_dist_mc": {
+      "0": 0.34469,
+      "1": 0.65531
+    },
+    "expected_mean_coefficient_gap_per_tie": 48.51339526062294,
+    "mean_coefficient_gap_sd_across_draws_mc": 4.27499438862149,
+    "mean_opponent_entropy_bits": 2.774147203150291,
+    "possible_opponents_per_runner_up": {
+      "Atletico Madrid": 7,
+      "Tottenham Hotspur": 7,
+      "Liverpool": 7,
+      "Schalke 04": 7,
+      "Ajax": 7,
+      "Lyon": 7,
+      "Roma": 7,
+      "Manchester United": 7
+    },
+    "expected_opponent_coefficient": {
+      "Atletico Madrid": 116.70429616774605,
+      "Tottenham Hotspur": 116.5224296490781,
+      "Liverpool": 120.3887090153921,
+      "Schalke 04": 121.50584411696698,
+      "Ajax": 114.02542758805205,
+      "Lyon": 120.87002580586048,
+      "Roma": 109.1369812134908,
+      "Manchester United": 116.8462864434168,
+      "Borussia Dortmund": 65.59713815748951,
+      "Barcelona": 71.0322673366021,
+      "Paris Saint-Germain": 79.38621062535012,
+      "Porto": 77.52279472642434,
+      "Bayern Munich": 77.39553163109171,
+      "Manchester City": 80.45547835152452,
+      "Real Madrid": 71.47975910569457,
+      "Juventus": 75.13082006582496
+    },
+    "max_abs_error_exact_vs_mc": 0.0025994680887748978
+  }
+}

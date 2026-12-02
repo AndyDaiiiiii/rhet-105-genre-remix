@@ -1,0 +1,168 @@
+{
+ "label": "UEFA Champions League 2017/18 Round of 16",
+ "notes": "Coefficients are APPROXIMATE 5-year UEFA club coefficients around the time of the draw, included only to rank clubs for the 'big clash' / balance metrics. Replace them with official values if you need precision.",
+ "teams": [
+  {
+   "name": "Manchester United",
+   "short": "Man Utd",
+   "association": "ENG",
+   "group": "A",
+   "position": "winner",
+   "coefficient": 75
+  },
+  {
+   "name": "Paris Saint-Germain",
+   "short": "PSG",
+   "association": "FRA",
+   "group": "B",
+   "position": "winner",
+   "coefficient": 115
+  },
+  {
+   "name": "Roma",
+   "short": "Roma",
+   "association": "ITA",
+   "group": "C",
+   "position": "winner",
+   "coefficient": 73
+  },
+  {
+   "name": "Barcelona",
+   "short": "Barcelona",
+   "association": "ESP",
+   "group": "D",
+   "position": "winner",
+   "coefficient": 140
+  },
+  {
+   "name": "Liverpool",
+   "short": "Liverpool",
+   "association": "ENG",
+   "group": "E",
+   "position": "winner",
+   "coefficient": 51
+  },
+  {
+   "name": "Manchester City",
+   "short": "Man City",
+   "association": "ENG",
+   "group": "F",
+   "position": "winner",
+   "coefficient": 85
+  },
+  {
+   "name": "Besiktas",
+   "short": "Beşiktaş",
+   "association": "TUR",
+   "group": "G",
+   "position": "winner",
+   "coefficient": 70
+  },
+  {
+   "name": "Tottenham Hotspur",
+   "short": "Spurs",
+   "association": "ENG",
+   "group": "H",
+   "position": "winner",
+   "coefficient": 41
+  },
+  {
+   "name": "Basel",
+   "short": "Basel",
+   "association": "SUI",
+   "group": "A",
+   "position": "runner_up",
+   "coefficient": 72
+  },
+  {
+   "name": "Bayern Munich",
+   "short": "Bayern",
+   "association": "GER",
+   "group": "B",
+   "position": "runner_up",
+   "coefficient": 155
+  },
+  {
+   "name": "Chelsea",
+   "short": "Chelsea",
+   "association": "ENG",
+   "group": "C",
+   "position": "runner_up",
+   "coefficient": 98
+  },
+  {
+   "name": "Juventus",
+   "short": "Juventus",
+   "association": "ITA",
+   "group": "D",
+   "position": "runner_up",
+   "coefficient": 133
+  },
+  {
+   "name": "Sevilla",
+   "short": "Sevilla",
+   "association": "ESP",
+   "group": "E",
+   "position": "runner_up",
+   "coefficient": 106
+  },
+  {
+   "name": "Shakhtar Donetsk",
+   "short": "Shakhtar",
+   "association": "UKR",
+   "group": "F",
+   "position": "runner_up",
+   "coefficient": 80
+  },
+  {
+   "name": "Porto",
+   "short": "Porto",
+   "association": "POR",
+   "group": "G",
+   "position": "runner_up",
+   "coefficient": 95
+  },
+  {
+   "name": "Real Madrid",
+   "short": "R. Madrid",
+   "association": "ESP",
+   "group": "H",
+   "position": "runner_up",
+   "coefficient": 162
+  }
+ ],
+ "actual_draw": [
+  [
+   "Juventus",
+   "Tottenham Hotspur"
+  ],
+  [
+   "Basel",
+   "Manchester City"
+  ],
+  [
+   "Porto",
+   "Liverpool"
+  ],
+  [
+   "Sevilla",
+   "Manchester United"
+  ],
+  [
+   "Real Madrid",
+   "Paris Saint-Germain"
+  ],
+  [
+   "Shakhtar Donetsk",
+   "Roma"
+  ],
+  [
+   "Chelsea",
+   "Barcelona"
+  ],
+  [
+   "Bayern Munich",
+   "Besiktas"
+  ]
+ ]
+}

@@ -1,0 +1,81 @@
+rule_set,draw_no,tie_no,runner_up,winner,same_association
+original,1,1,Real Madrid,Paris Saint-Germain,False
+original,1,2,Shakhtar Donetsk,Besiktas,False
+original,1,3,Chelsea,Barcelona,False
+original,1,4,Sevilla,Manchester City,False
+original,1,5,Bayern Munich,Tottenham Hotspur,False
+original,1,6,Juventus,Liverpool,False
+original,1,7,Basel,Roma,False
+original,1,8,Porto,Manchester United,False
+original,2,1,Juventus,Tottenham Hotspur,False
+original,2,2,Real Madrid,Besiktas,False
+original,2,3,Sevilla,Paris Saint-Germain,False
+original,2,4,Porto,Roma,False
+original,2,5,Shakhtar Donetsk,Manchester United,False
+original,2,6,Bayern Munich,Manchester City,False
+original,2,7,Chelsea,Barcelona,False
+original,2,8,Basel,Liverpool,False
+original,3,1,Porto,Roma,False
+original,3,2,Chelsea,Paris Saint-Germain,False
+original,3,3,Juventus,Besiktas,False
+original,3,4,Shakhtar Donetsk,Liverpool,False
+original,3,5,Bayern Munich,Tottenham Hotspur,False
+original,3,6,Basel,Barcelona,False
+original,3,7,Sevilla,Manchester United,False
+original,3,8,Real Madrid,Manchester City,False
+original,4,1,Shakhtar Donetsk,Tottenham Hotspur,False
+original,4,2,Sevilla,Manchester City,False
+original,4,3,Porto,Manchester United,False
+original,4,4,Chelsea,Besiktas,False
+original,4,5,Bayern Munich,Roma,False
+original,4,6,Juventus,Liverpool,False
+original,4,7,Basel,Barcelona,False
+original,4,8,Real Madrid,Paris Saint-Germain,False
+original,5,1,Chelsea,Barcelona,False
+original,5,2,Sevilla,Besiktas,False
+original,5,3,Juventus,Liverpool,False
+original,5,4,Porto,Paris Saint-Germain,False
+original,5,5,Bayern Munich,Manchester City,False
+original,5,6,Basel,Roma,False
+original,5,7,Shakhtar Donetsk,Tottenham Hotspur,False
+original,5,8,Real Madrid,Manchester United,False
+modified,1,1,Real Madrid,Paris Saint-Germain,False
+modified,1,2,Shakhtar Donetsk,Besiktas,False
+modified,1,3,Chelsea,Barcelona,False
+modified,1,4,Sevilla,Tottenham Hotspur,False
+modified,1,5,Juventus,Roma,True
+modified,1,6,Porto,Manchester City,False
+modified,1,7,Bayern Munich,Manchester United,False
+modified,1,8,Basel,Liverpool,False
+modified,2,1,Sevilla,Manchester City,False
+modified,2,2,Porto,Roma,False
+modified,2,3,Shakhtar Donetsk,Manchester United,False
+modified,2,4,Bayern Munich,Tottenham Hotspur,False
+modified,2,5,Chelsea,Besiktas,False
+modified,2,6,Basel,Liverpool,False
+modified,2,7,Juventus,Paris Saint-Germain,False
+modified,2,8,Real Madrid,Barcelona,True
+modified,3,1,Bayern Munich,Besiktas,False
+modified,3,2,Porto,Paris Saint-Germain,False
+modified,3,3,Juventus,Manchester City,False
+modified,3,4,Sevilla,Roma,False
+modified,3,5,Chelsea,Liverpool,True
+modified,3,6,Shakhtar Donetsk,Tottenham Hotspur,False
+modified,3,7,Real Madrid,Manchester United,False
+modified,3,8,Basel,Barcelona,False
+modified,4,1,Juventus,Manchester United,False
+modified,4,2,Porto,Roma,False
+modified,4,3,Basel,Liverpool,False
+modified,4,4,Real Madrid,Manchester City,False
+modified,4,5,Shakhtar Donetsk,Paris Saint-Germain,False
+modified,4,6,Chelsea,Besiktas,False
+modified,4,7,Bayern Munich,Tottenham Hotspur,False
+modified,4,8,Sevilla,Barcelona,True
+modified,5,1,Juventus,Roma,True
+modified,5,2,Sevilla,Tottenham Hotspur,False
+modified,5,3,Real Madrid,Paris Saint-Germain,False
+modified,5,4,Chelsea,Besiktas,False
+modified,5,5,Shakhtar Donetsk,Barcelona,False
+modified,5,6,Porto,Manchester City,False
+modified,5,7,Bayern Munich,Manchester United,False
+modified,5,8,Basel,Liverpool,False

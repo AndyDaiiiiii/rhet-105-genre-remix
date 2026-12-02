@@ -1,0 +1,199 @@
+{
+  "season": "UEFA Champions League 2019/20 Round of 16",
+  "config": {
+    "sims": 100000,
+    "seed": 2024,
+    "exception_limit": 1,
+    "exception_mode": "exactly",
+    "big_top_n": 6
+  },
+  "original": {
+    "rules": "Original old rules: winners v runners-up; no same-group ties; no same-association ties",
+    "valid_brackets_total": 2002,
+    "valid_brackets_by_same_assoc_ties": {
+      "0": 2002
+    },
+    "distinct_brackets_seen_in_simulation": 2002,
+    "p_same_association_tie_in_draw": 0.0,
+    "same_association_ties_dist_exact": {
+      "0": 1.0
+    },
+    "same_association_tie_probabilities": [],
+    "big_club_definition": "top 6 coefficients among the 16 clubs",
+    "big_clubs": [
+      "Real Madrid",
+      "Atletico Madrid",
+      "Bayern Munich",
+      "Manchester City",
+      "Juventus",
+      "Barcelona"
+    ],
+    "expected_big_clashes_per_draw": 1.0190115486917857,
+    "p_at_least_one_big_clash_mc": 0.82025,
+    "big_clashes_per_draw_dist_mc": {
+      "0": 0.17975,
+      "1": 0.61958,
+      "2": 0.20067
+    },
+    "expected_mean_coefficient_gap_per_tie": 40.9749629094869,
+    "mean_coefficient_gap_sd_across_draws_mc": 6.372293857102402,
+    "mean_opponent_entropy_bits": 2.413205114053731,
+    "possible_opponents_per_runner_up": {
+      "Real Madrid": 5,
+      "Tottenham Hotspur": 5,
+      "Atalanta": 6,
+      "Atletico Madrid": 5,
+      "Napoli": 6,
+      "Borussia Dortmund": 5,
+      "Lyon": 6,
+      "Chelsea": 5
+    },
+    "expected_opponent_coefficient": {
+      "Real Madrid": 101.7815434916259,
+      "Tottenham Hotspur": 97.46208523368787,
+      "Atalanta": 96.50048434112804,
+      "Atletico Madrid": 97.20116653724037,
+      "Napoli": 99.08183043415393,
+      "Borussia Dortmund": 96.62752954576563,
+      "Lyon": 107.55228708659094,
+      "Chelsea": 111.79307332980764,
+      "Paris Saint-Germain": 81.92163382356999,
+      "Bayern Munich": 90.07389054642249,
+      "Manchester City": 102.236530196714,
+      "Juventus": 93.89475769097487,
+      "Liverpool": 90.06732718673486,
+      "Barcelona": 66.62918858476473,
+      "RB Leipzig": 92.54072450752913,
+      "Valencia": 64.63594746329039
+    },
+    "max_abs_error_exact_vs_mc": 0.0031718637875624844
+  },
+  "modified": {
+    "rules": "Modified rules (exactly 1 same-association tie): winners v runners-up; no same-group ties; exactly 1 same-association tie(s) allowed",
+    "valid_brackets_total": 4302,
+    "valid_brackets_by_same_assoc_ties": {
+      "0": 0,
+      "1": 4302
+    },
+    "distinct_brackets_seen_in_simulation": 4302,
+    "p_same_association_tie_in_draw": 1.0,
+    "same_association_ties_dist_exact": {
+      "1": 0.9999999999999999
+    },
+    "same_association_tie_probabilities": [
+      {
+        "runner_up": "Atletico Madrid",
+        "winner": "Valencia",
+        "probability": 0.08051925236232634
+      },
+      {
+        "runner_up": "Atletico Madrid",
+        "winner": "Barcelona",
+        "probability": 0.0801246307803505
+      },
+      {
+        "runner_up": "Chelsea",
+        "winner": "Manchester City",
+        "probability": 0.07909709116287712
+      },
+      {
+        "runner_up": "Chelsea",
+        "winner": "Liverpool",
+        "probability": 0.07909709116287712
+      },
+      {
+        "runner_up": "Real Madrid",
+        "winner": "Valencia",
+        "probability": 0.07902116745281056
+      },
+      {
+        "runner_up": "Real Madrid",
+        "winner": "Barcelona",
+        "probability": 0.07880996360965381
+      },
+      {
+        "runner_up": "Tottenham Hotspur",
+        "winner": "Manchester City",
+        "probability": 0.07760033222543229
+      },
+      {
+        "runner_up": "Tottenham Hotspur",
+        "winner": "Liverpool",
+        "probability": 0.07760033222543229
+      },
+      {
+        "runner_up": "Napoli",
+        "winner": "Juventus",
+        "probability": 0.07456359402088654
+      },
+      {
+        "runner_up": "Atalanta",
+        "winner": "Juventus",
+        "probability": 0.07456359402088653
+      },
+      {
+        "runner_up": "Borussia Dortmund",
+        "winner": "Bayern Munich",
+        "probability": 0.07442095644222002
+      },
+      {
+        "runner_up": "Borussia Dortmund",
+        "winner": "RB Leipzig",
+        "probability": 0.07352809668266737
+      },
+      {
+        "runner_up": "Lyon",
+        "winner": "Paris Saint-Germain",
+        "probability": 0.07105389785157888
+      }
+    ],
+    "big_club_definition": "top 6 coefficients among the 16 clubs",
+    "big_clubs": [
+      "Real Madrid",
+      "Atletico Madrid",
+      "Bayern Munich",
+      "Manchester City",
+      "Juventus",
+      "Barcelona"
+    ],
+    "expected_big_clashes_per_draw": 1.0048714753468844,
+    "p_at_least_one_big_clash_mc": 0.79309,
+    "big_clashes_per_draw_dist_mc": {
+      "0": 0.20691,
+      "1": 0.58336,
+      "2": 0.20973
+    },
+    "expected_mean_coefficient_gap_per_tie": 41.01035301769006,
+    "mean_coefficient_gap_sd_across_draws_mc": 7.294466384758612,
+    "mean_opponent_entropy_bits": 2.751107127737274,
+    "possible_opponents_per_runner_up": {
+      "Real Madrid": 7,
+      "Tottenham Hotspur": 7,
+      "Atalanta": 7,
+      "Atletico Madrid": 7,
+      "Napoli": 7,
+      "Borussia Dortmund": 7,
+      "Lyon": 7,
+      "Chelsea": 7
+    },
+    "expected_opponent_coefficient": {
+      "Real Madrid": 101.16812156706929,
+      "Tottenham Hotspur": 97.09722306428597,
+      "Atalanta": 98.58605238114336,
+      "Atletico Madrid": 97.38964559647512,
+      "Napoli": 100.96150099498382,
+      "Borussia Dortmund": 96.14829164576297,
+      "Lyon": 107.70859519476906,
+      "Chelsea": 108.94056955551476,
+      "Paris Saint-Germain": 79.52263232703508,
+      "Bayern Munich": 87.96266492854373,
+      "Manchester City": 97.95451313502461,
+      "Juventus": 86.37577464081774,
+      "Liverpool": 86.75596966977687,
+      "Barcelona": 76.7843046498442,
+      "RB Leipzig": 90.96659711420581,
+      "Valencia": 75.67754353475542
+    },
+    "max_abs_error_exact_vs_mc": 0.0028849009886026677
+  }
+}

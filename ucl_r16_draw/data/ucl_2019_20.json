@@ -1,0 +1,168 @@
+{
+ "label": "UEFA Champions League 2019/20 Round of 16",
+ "notes": "Coefficients are APPROXIMATE 5-year UEFA club coefficients around the time of the draw, included only to rank clubs for the 'big clash' / balance metrics. Replace them with official values if you need precision.",
+ "teams": [
+  {
+   "name": "Paris Saint-Germain",
+   "short": "PSG",
+   "association": "FRA",
+   "group": "A",
+   "position": "winner",
+   "coefficient": 103
+  },
+  {
+   "name": "Bayern Munich",
+   "short": "Bayern",
+   "association": "GER",
+   "group": "B",
+   "position": "winner",
+   "coefficient": 128
+  },
+  {
+   "name": "Manchester City",
+   "short": "Man City",
+   "association": "ENG",
+   "group": "C",
+   "position": "winner",
+   "coefficient": 106
+  },
+  {
+   "name": "Juventus",
+   "short": "Juventus",
+   "association": "ITA",
+   "group": "D",
+   "position": "winner",
+   "coefficient": 124
+  },
+  {
+   "name": "Liverpool",
+   "short": "Liverpool",
+   "association": "ENG",
+   "group": "E",
+   "position": "winner",
+   "coefficient": 92
+  },
+  {
+   "name": "Barcelona",
+   "short": "Barcelona",
+   "association": "ESP",
+   "group": "F",
+   "position": "winner",
+   "coefficient": 138
+  },
+  {
+   "name": "RB Leipzig",
+   "short": "Leipzig",
+   "association": "GER",
+   "group": "G",
+   "position": "winner",
+   "coefficient": 55
+  },
+  {
+   "name": "Valencia",
+   "short": "Valencia",
+   "association": "ESP",
+   "group": "H",
+   "position": "winner",
+   "coefficient": 62
+  },
+  {
+   "name": "Real Madrid",
+   "short": "R. Madrid",
+   "association": "ESP",
+   "group": "A",
+   "position": "runner_up",
+   "coefficient": 146
+  },
+  {
+   "name": "Tottenham Hotspur",
+   "short": "Spurs",
+   "association": "ENG",
+   "group": "B",
+   "position": "runner_up",
+   "coefficient": 79
+  },
+  {
+   "name": "Atalanta",
+   "short": "Atalanta",
+   "association": "ITA",
+   "group": "C",
+   "position": "runner_up",
+   "coefficient": 14
+  },
+  {
+   "name": "Atletico Madrid",
+   "short": "Atlético",
+   "association": "ESP",
+   "group": "D",
+   "position": "runner_up",
+   "coefficient": 127
+  },
+  {
+   "name": "Napoli",
+   "short": "Napoli",
+   "association": "ITA",
+   "group": "E",
+   "position": "runner_up",
+   "coefficient": 80
+  },
+  {
+   "name": "Borussia Dortmund",
+   "short": "Dortmund",
+   "association": "GER",
+   "group": "F",
+   "position": "runner_up",
+   "coefficient": 85
+  },
+  {
+   "name": "Lyon",
+   "short": "Lyon",
+   "association": "FRA",
+   "group": "G",
+   "position": "runner_up",
+   "coefficient": 59
+  },
+  {
+   "name": "Chelsea",
+   "short": "Chelsea",
+   "association": "ENG",
+   "group": "H",
+   "position": "runner_up",
+   "coefficient": 92
+  }
+ ],
+ "actual_draw": [
+  [
+   "Borussia Dortmund",
+   "Paris Saint-Germain"
+  ],
+  [
+   "Real Madrid",
+   "Manchester City"
+  ],
+  [
+   "Atalanta",
+   "Valencia"
+  ],
+  [
+   "Atletico Madrid",
+   "Liverpool"
+  ],
+  [
+   "Chelsea",
+   "Bayern Munich"
+  ],
+  [
+   "Lyon",
+   "Juventus"
+  ],
+  [
+   "Tottenham Hotspur",
+   "RB Leipzig"
+  ],
+  [
+   "Napoli",
+   "Barcelona"
+  ]
+ ]
+}

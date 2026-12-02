@@ -13,7 +13,7 @@ same-association rule**.
 server; open it in a browser). It runs the same draw engine in JavaScript:
 
 * **Two live draw boards.** Old rules and the modified rules are drawn with the same random balls, and the same-country tie is highlighted in gold.
-* **Controls.** Season picker, the **on/off toggle** for the one-tie exception, *At most one* / *Exactly one*, and the "big club" cut-off.
+* **Controls.** Season picker (2017/18 to 2023/24), the **on/off toggle** for the one-tie exception, and *Derby can happen* (at most one) vs *Derby every draw* (exactly one), with a one-line explanation of the chosen option.
 * **Headline stats.** Exact odds of every same-country tie, and the full 8×8 probability matrix (with a *Change* view).
 * **Effects on clubs.** Who gets a harder or easier draw, and an in-browser Monte Carlo check.
 * **Your own teams.** Paste or upload your own CSV team list.
@@ -125,8 +125,7 @@ checks this.
 
 Team names are **never hardcoded**. Each season is a data file in `data/`:
 
-* `data/ucl_2023_24.json`: the last season under the old format
-* `data/ucl_2022_23.json`: a season with many possible domestic ties
+* `data/ucl_2017_18.json` … `data/ucl_2023_24.json`: the last seven seasons under the old format (2023/24 was the final one)
 * `data/example_custom_teams.csv`: a made-up field showing the CSV format
 
 To add your own, copy one of these files and edit it. In JSON, each team needs
@@ -200,6 +199,7 @@ same balls produce under each rule set.
   happens in **72%** of draws, and each pairing has a chance of about 9%. In
   2023/24 only RB Leipzig could meet compatriots (Bayern or Dortmund), and that
   happens in **28.6%** of draws.
+* **2023/24 is the odd one out.** Across all seven seasons (see `results/overview.md`), the chance of a domestic tie is between 67% and 85% in every season except 2023/24, where it is 29%.
 * **"At most one" can mean "no restriction at all".** In 2023/24 Leipzig was the
   only club with possible domestic opponents, and a club only plays one tie.
   So the modified rule is the same as dropping the association rule entirely.

@@ -1,0 +1,168 @@
+{
+ "label": "UEFA Champions League 2018/19 Round of 16",
+ "notes": "Coefficients are APPROXIMATE 5-year UEFA club coefficients around the time of the draw, included only to rank clubs for the 'big clash' / balance metrics. Replace them with official values if you need precision.",
+ "teams": [
+  {
+   "name": "Borussia Dortmund",
+   "short": "Dortmund",
+   "association": "GER",
+   "group": "A",
+   "position": "winner",
+   "coefficient": 89
+  },
+  {
+   "name": "Barcelona",
+   "short": "Barcelona",
+   "association": "ESP",
+   "group": "B",
+   "position": "winner",
+   "coefficient": 128
+  },
+  {
+   "name": "Paris Saint-Germain",
+   "short": "PSG",
+   "association": "FRA",
+   "group": "C",
+   "position": "winner",
+   "coefficient": 103
+  },
+  {
+   "name": "Porto",
+   "short": "Porto",
+   "association": "POR",
+   "group": "D",
+   "position": "winner",
+   "coefficient": 93
+  },
+  {
+   "name": "Bayern Munich",
+   "short": "Bayern",
+   "association": "GER",
+   "group": "E",
+   "position": "winner",
+   "coefficient": 135
+  },
+  {
+   "name": "Manchester City",
+   "short": "Man City",
+   "association": "ENG",
+   "group": "F",
+   "position": "winner",
+   "coefficient": 100
+  },
+  {
+   "name": "Real Madrid",
+   "short": "R. Madrid",
+   "association": "ESP",
+   "group": "G",
+   "position": "winner",
+   "coefficient": 162
+  },
+  {
+   "name": "Juventus",
+   "short": "Juventus",
+   "association": "ITA",
+   "group": "H",
+   "position": "winner",
+   "coefficient": 126
+  },
+  {
+   "name": "Atletico Madrid",
+   "short": "Atlético",
+   "association": "ESP",
+   "group": "A",
+   "position": "runner_up",
+   "coefficient": 140
+  },
+  {
+   "name": "Tottenham Hotspur",
+   "short": "Spurs",
+   "association": "ENG",
+   "group": "B",
+   "position": "runner_up",
+   "coefficient": 67
+  },
+  {
+   "name": "Liverpool",
+   "short": "Liverpool",
+   "association": "ENG",
+   "group": "C",
+   "position": "runner_up",
+   "coefficient": 59
+  },
+  {
+   "name": "Schalke 04",
+   "short": "Schalke",
+   "association": "GER",
+   "group": "D",
+   "position": "runner_up",
+   "coefficient": 62
+  },
+  {
+   "name": "Ajax",
+   "short": "Ajax",
+   "association": "NED",
+   "group": "E",
+   "position": "runner_up",
+   "coefficient": 70
+  },
+  {
+   "name": "Lyon",
+   "short": "Lyon",
+   "association": "FRA",
+   "group": "F",
+   "position": "runner_up",
+   "coefficient": 54
+  },
+  {
+   "name": "Roma",
+   "short": "Roma",
+   "association": "ITA",
+   "group": "G",
+   "position": "runner_up",
+   "coefficient": 64
+  },
+  {
+   "name": "Manchester United",
+   "short": "Man Utd",
+   "association": "ENG",
+   "group": "H",
+   "position": "runner_up",
+   "coefficient": 82
+  }
+ ],
+ "actual_draw": [
+  [
+   "Schalke 04",
+   "Manchester City"
+  ],
+  [
+   "Atletico Madrid",
+   "Juventus"
+  ],
+  [
+   "Manchester United",
+   "Paris Saint-Germain"
+  ],
+  [
+   "Tottenham Hotspur",
+   "Borussia Dortmund"
+  ],
+  [
+   "Lyon",
+   "Barcelona"
+  ],
+  [
+   "Roma",
+   "Porto"
+  ],
+  [
+   "Ajax",
+   "Real Madrid"
+  ],
+  [
+   "Liverpool",
+   "Bayern Munich"
+  ]
+ ]
+}

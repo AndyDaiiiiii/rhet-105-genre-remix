@@ -1,0 +1,57 @@
+runner_up,runner_up_assoc,winner,winner_assoc,same_association,p_original_exact,p_original_montecarlo,p_modified_exact,p_modified_montecarlo,delta_exact
+Paris Saint-Germain,FRA,Liverpool,ENG,False,0.178561,0.17788,0.144109,0.14318,-0.034452
+Paris Saint-Germain,FRA,Ajax,NED,False,0.135338,0.13731,0.141077,0.14253,0.005739
+Paris Saint-Germain,FRA,Real Madrid,ESP,False,0.193642,0.19331,0.151064,0.15085,-0.042578
+Paris Saint-Germain,FRA,Bayern Munich,GER,False,0.135338,0.13476,0.141077,0.14183,0.005739
+Paris Saint-Germain,FRA,Manchester United,ENG,False,0.178561,0.17754,0.144109,0.14375,-0.034452
+Paris Saint-Germain,FRA,Lille,FRA,True,0.0,0.0,0.137917,0.13674,0.137917
+Paris Saint-Germain,FRA,Juventus,ITA,False,0.178561,0.1792,0.140648,0.14112,-0.037913
+Atletico Madrid,ESP,Manchester City,ENG,False,0.184439,0.18432,0.142798,0.14012,-0.041641
+Atletico Madrid,ESP,Ajax,NED,False,0.139789,0.13863,0.143223,0.14094,0.003434
+Atletico Madrid,ESP,Real Madrid,ESP,True,0.0,0.0,0.137074,0.13833,0.137074
+Atletico Madrid,ESP,Bayern Munich,GER,False,0.139789,0.13856,0.143223,0.14329,0.003434
+Atletico Madrid,ESP,Manchester United,ENG,False,0.18708,0.18817,0.146335,0.1473,-0.040745
+Atletico Madrid,ESP,Lille,FRA,False,0.161824,0.16294,0.144916,0.1473,-0.016908
+Atletico Madrid,ESP,Juventus,ITA,False,0.18708,0.18738,0.142431,0.14272,-0.044649
+Sporting CP,POR,Manchester City,ENG,False,0.147513,0.14792,0.142884,0.14312,-0.004629
+Sporting CP,POR,Liverpool,ENG,False,0.148223,0.14661,0.141622,0.14266,-0.006601
+Sporting CP,POR,Real Madrid,ESP,False,0.163711,0.1632,0.152295,0.15091,-0.011416
+Sporting CP,POR,Bayern Munich,GER,False,0.112788,0.11432,0.139871,0.13901,0.027083
+Sporting CP,POR,Manchester United,ENG,False,0.148223,0.14818,0.141622,0.1422,-0.006601
+Sporting CP,POR,Lille,FRA,False,0.131321,0.13059,0.141687,0.14178,0.010366
+Sporting CP,POR,Juventus,ITA,False,0.148223,0.14918,0.140018,0.14032,-0.008205
+Inter Milan,ITA,Manchester City,ENG,False,0.184439,0.18129,0.139888,0.14181,-0.044551
+Inter Milan,ITA,Liverpool,ENG,False,0.18708,0.18883,0.140369,0.1391,-0.046711
+Inter Milan,ITA,Ajax,NED,False,0.139789,0.14,0.140983,0.14178,0.001194
+Inter Milan,ITA,Bayern Munich,GER,False,0.139789,0.13978,0.140983,0.13967,0.001194
+Inter Milan,ITA,Manchester United,ENG,False,0.18708,0.18922,0.140369,0.13857,-0.046711
+Inter Milan,ITA,Lille,FRA,False,0.161824,0.16088,0.142883,0.14371,-0.018941
+Inter Milan,ITA,Juventus,ITA,True,0.0,0.0,0.154523,0.15536,0.154523
+Benfica,POR,Manchester City,ENG,False,0.147513,0.14792,0.142884,0.14493,-0.004629
+Benfica,POR,Liverpool,ENG,False,0.148223,0.14855,0.141622,0.14263,-0.006601
+Benfica,POR,Ajax,NED,False,0.112788,0.11327,0.139871,0.13921,0.027083
+Benfica,POR,Real Madrid,ESP,False,0.163711,0.1642,0.152295,0.15098,-0.011416
+Benfica,POR,Manchester United,ENG,False,0.148223,0.1472,0.141622,0.1414,-0.006601
+Benfica,POR,Lille,FRA,False,0.131321,0.13111,0.141687,0.14007,0.010366
+Benfica,POR,Juventus,ITA,False,0.148223,0.14775,0.140018,0.14078,-0.008205
+Villarreal,ESP,Manchester City,ENG,False,0.184439,0.18627,0.142798,0.14231,-0.041641
+Villarreal,ESP,Liverpool,ENG,False,0.18708,0.18722,0.146335,0.14699,-0.040745
+Villarreal,ESP,Ajax,NED,False,0.139789,0.14011,0.143223,0.14287,0.003434
+Villarreal,ESP,Real Madrid,ESP,True,0.0,0.0,0.137074,0.13722,0.137074
+Villarreal,ESP,Bayern Munich,GER,False,0.139789,0.13906,0.143223,0.14413,0.003434
+Villarreal,ESP,Lille,FRA,False,0.161824,0.161,0.144916,0.14428,-0.016908
+Villarreal,ESP,Juventus,ITA,False,0.18708,0.18634,0.142431,0.1422,-0.044649
+Red Bull Salzburg,AUT,Manchester City,ENG,False,0.151657,0.15228,0.144512,0.14409,-0.007145
+Red Bull Salzburg,AUT,Liverpool,ENG,False,0.150834,0.15091,0.141353,0.14134,-0.009481
+Red Bull Salzburg,AUT,Ajax,NED,False,0.114805,0.11343,0.139529,0.14045,0.024724
+Red Bull Salzburg,AUT,Real Madrid,ESP,False,0.166229,0.16727,0.153791,0.15491,-0.012438
+Red Bull Salzburg,AUT,Bayern Munich,GER,False,0.114805,0.11627,0.139529,0.13956,0.024724
+Red Bull Salzburg,AUT,Manchester United,ENG,False,0.150834,0.14969,0.141353,0.14215,-0.009481
+Red Bull Salzburg,AUT,Juventus,ITA,False,0.150834,0.15015,0.139932,0.1375,-0.010902
+Chelsea,ENG,Manchester City,ENG,True,0.0,0.0,0.144235,0.14362,0.144235
+Chelsea,ENG,Liverpool,ENG,True,0.0,0.0,0.144588,0.1441,0.144588
+Chelsea,ENG,Ajax,NED,False,0.217702,0.21725,0.152094,0.15222,-0.065608
+Chelsea,ENG,Real Madrid,ESP,False,0.312707,0.31202,0.116406,0.1168,-0.196301
+Chelsea,ENG,Bayern Munich,GER,False,0.217702,0.21725,0.152094,0.15251,-0.065608
+Chelsea,ENG,Manchester United,ENG,True,0.0,0.0,0.144588,0.14463,0.144588
+Chelsea,ENG,Lille,FRA,False,0.251888,0.25348,0.145994,0.14612,-0.105894

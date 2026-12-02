@@ -1,0 +1,168 @@
+{
+ "label": "UEFA Champions League 2021/22 Round of 16 (re-drawn after the software error)",
+ "notes": "Coefficients are APPROXIMATE 5-year UEFA club coefficients around the time of the draw, included only to rank clubs for the 'big clash' / balance metrics. Replace them with official values if you need precision.",
+ "teams": [
+  {
+   "name": "Manchester City",
+   "short": "Man City",
+   "association": "ENG",
+   "group": "A",
+   "position": "winner",
+   "coefficient": 125
+  },
+  {
+   "name": "Liverpool",
+   "short": "Liverpool",
+   "association": "ENG",
+   "group": "B",
+   "position": "winner",
+   "coefficient": 120
+  },
+  {
+   "name": "Ajax",
+   "short": "Ajax",
+   "association": "NED",
+   "group": "C",
+   "position": "winner",
+   "coefficient": 82
+  },
+  {
+   "name": "Real Madrid",
+   "short": "R. Madrid",
+   "association": "ESP",
+   "group": "D",
+   "position": "winner",
+   "coefficient": 127
+  },
+  {
+   "name": "Bayern Munich",
+   "short": "Bayern",
+   "association": "GER",
+   "group": "E",
+   "position": "winner",
+   "coefficient": 134
+  },
+  {
+   "name": "Manchester United",
+   "short": "Man Utd",
+   "association": "ENG",
+   "group": "F",
+   "position": "winner",
+   "coefficient": 105
+  },
+  {
+   "name": "Lille",
+   "short": "Lille",
+   "association": "FRA",
+   "group": "G",
+   "position": "winner",
+   "coefficient": 31
+  },
+  {
+   "name": "Juventus",
+   "short": "Juventus",
+   "association": "ITA",
+   "group": "H",
+   "position": "winner",
+   "coefficient": 120
+  },
+  {
+   "name": "Paris Saint-Germain",
+   "short": "PSG",
+   "association": "FRA",
+   "group": "A",
+   "position": "runner_up",
+   "coefficient": 113
+  },
+  {
+   "name": "Atletico Madrid",
+   "short": "Atlético",
+   "association": "ESP",
+   "group": "B",
+   "position": "runner_up",
+   "coefficient": 115
+  },
+  {
+   "name": "Sporting CP",
+   "short": "Sporting",
+   "association": "POR",
+   "group": "C",
+   "position": "runner_up",
+   "coefficient": 53
+  },
+  {
+   "name": "Inter Milan",
+   "short": "Inter",
+   "association": "ITA",
+   "group": "D",
+   "position": "runner_up",
+   "coefficient": 53
+  },
+  {
+   "name": "Benfica",
+   "short": "Benfica",
+   "association": "POR",
+   "group": "E",
+   "position": "runner_up",
+   "coefficient": 61
+  },
+  {
+   "name": "Villarreal",
+   "short": "Villarreal",
+   "association": "ESP",
+   "group": "F",
+   "position": "runner_up",
+   "coefficient": 68
+  },
+  {
+   "name": "Red Bull Salzburg",
+   "short": "Salzburg",
+   "association": "AUT",
+   "group": "G",
+   "position": "runner_up",
+   "coefficient": 59
+  },
+  {
+   "name": "Chelsea",
+   "short": "Chelsea",
+   "association": "ENG",
+   "group": "H",
+   "position": "runner_up",
+   "coefficient": 98
+  }
+ ],
+ "actual_draw": [
+  [
+   "Red Bull Salzburg",
+   "Bayern Munich"
+  ],
+  [
+   "Sporting CP",
+   "Manchester City"
+  ],
+  [
+   "Benfica",
+   "Ajax"
+  ],
+  [
+   "Chelsea",
+   "Lille"
+  ],
+  [
+   "Atletico Madrid",
+   "Manchester United"
+  ],
+  [
+   "Villarreal",
+   "Juventus"
+  ],
+  [
+   "Inter Milan",
+   "Liverpool"
+  ],
+  [
+   "Paris Saint-Germain",
+   "Real Madrid"
+  ]
+ ]
+}

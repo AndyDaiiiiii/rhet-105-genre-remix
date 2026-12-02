@@ -36,11 +36,13 @@ h3{font-size:24px}
 .switch input:checked+.track{background:var(--gold)}
 .switch input:checked+.track::after{transform:translateX(28px)}
 .switch input:focus-visible+.track{outline:3px solid #fff;outline-offset:2px}
-.switch.small{font-weight:400;font-size:14px;opacity:.9}
-.switch.small .track{width:44px;height:26px}
-.switch.small .track::after{width:20px;height:20px;top:3px;left:3px}
-.switch.small input:checked+.track::after{transform:translateX(18px)}
-.switch.small input:disabled~*{opacity:.4}
+.sel{font:600 16px Inter,sans-serif;border:1px solid rgba(255,255,255,.5);background:var(--pitch2);color:#fff;border-radius:999px;padding:0 38px 0 16px;min-height:44px;cursor:pointer;appearance:none;background-image:linear-gradient(45deg,transparent 50%,#fff 50%),linear-gradient(135deg,#fff 50%,transparent 50%);background-position:calc(100% - 20px) 19px,calc(100% - 14px) 19px;background-size:6px 6px;background-repeat:no-repeat}
+.seg{display:inline-flex;background:rgba(0,0,0,.18);border-radius:999px;padding:4px;gap:4px}
+.seg button{font:600 15px Inter,sans-serif;border:0;background:transparent;color:#fff;border-radius:999px;padding:0 16px;min-height:38px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--gold);color:#2a2000}
+.seg button:disabled{opacity:.4;cursor:default}
+.top p.hint{margin-top:12px;font-size:15px;opacity:.9;min-height:1.5em;max-width:70ch}
+.hint b{color:var(--gold)}
 .go{font:italic 800 28px "Barlow Condensed",Inter,sans-serif;letter-spacing:.02em;border:0;border-radius:14px;padding:0 34px;min-height:60px;cursor:pointer;background:var(--lime);color:#0b2a17;box-shadow:0 4px 0 #8fb43b;transition:transform .08s}
 .go:hover{filter:brightness(1.05)}
 .go:active{transform:translateY(3px);box-shadow:0 1px 0 #8fb43b}
@@ -128,11 +130,12 @@ textarea{width:100%;min-height:220px;font:14px/1.45 ui-monospace,Menlo,monospace
   <h1>Draw Lab</h1>
   <p>Old Champions League rule: <b>no same-country games</b> in the last 16. What if one could sneak through?</p>
   <div class="controls">
-   <div class="pills" id="season" aria-label="Season"></div>
+   <select class="sel" id="season" aria-label="Season"></select>
    <label class="switch"><input type="checkbox" id="toggle" checked><span class="track"></span><span>Allow 1 same-country game</span></label>
-   <label class="switch small"><input type="checkbox" id="force"><span class="track"></span><span>Force it every time</span></label>
+   <div class="seg" id="mode" role="group" aria-label="New rule type"><button data-m="at_most" aria-pressed="true">Derby can happen</button><button data-m="exactly" aria-pressed="false">Derby every draw</button></div>
    <button class="go" id="drawBtn">DRAW!</button>
   </div>
+  <p class="hint" id="hint"></p>
  </div>
 </section>
 
@@ -221,6 +224,11 @@ textarea{width:100%;min-height:220px;font:14px/1.45 ui-monospace,Menlo,monospace
 // ---------- data: [name, short, association, group, W|R, approx coefficient]
 const RAW = {
  "2023/24": [["Bayern Munich","Bayern","GER","A","W",136],["Arsenal","Arsenal","ENG","B","W",72],["Real Madrid","R. Madrid","ESP","C","W",121],["Real Sociedad","Sociedad","ESP","D","W",53],["Atletico Madrid","Atlético","ESP","E","W",89],["Borussia Dortmund","Dortmund","GER","F","W",86],["Manchester City","Man City","ENG","G","W",145],["Barcelona","Barcelona","ESP","H","W",98],["Copenhagen","Copenhagen","DEN","A","R",40],["PSV Eindhoven","PSV","NED","B","R",51],["Napoli","Napoli","ITA","C","R",66],["Inter Milan","Inter","ITA","D","R",89],["Lazio","Lazio","ITA","E","R",54],["Paris Saint-Germain","PSG","FRA","F","R",112],["RB Leipzig","Leipzig","GER","G","R",97],["Porto","Porto","POR","H","R",85]],
+ "2021/22": [["Manchester City","Man City","ENG","A","W",125],["Liverpool","Liverpool","ENG","B","W",120],["Ajax","Ajax","NED","C","W",82],["Real Madrid","R. Madrid","ESP","D","W",127],["Bayern Munich","Bayern","GER","E","W",134],["Manchester United","Man Utd","ENG","F","W",105],["Lille","Lille","FRA","G","W",31],["Juventus","Juventus","ITA","H","W",120],["Paris Saint-Germain","PSG","FRA","A","R",113],["Atletico Madrid","Atlético","ESP","B","R",115],["Sporting CP","Sporting","POR","C","R",53],["Inter Milan","Inter","ITA","D","R",53],["Benfica","Benfica","POR","E","R",61],["Villarreal","Villarreal","ESP","F","R",68],["Red Bull Salzburg","Salzburg","AUT","G","R",59],["Chelsea","Chelsea","ENG","H","R",98]],
+ "2020/21": [["Bayern Munich","Bayern","GER","A","W",136],["Real Madrid","R. Madrid","ESP","B","W",134],["Manchester City","Man City","ENG","C","W",116],["Liverpool","Liverpool","ENG","D","W",99],["Chelsea","Chelsea","ENG","E","W",83],["Borussia Dortmund","Dortmund","GER","F","W",85],["Juventus","Juventus","ITA","G","W",117],["Paris Saint-Germain","PSG","FRA","H","W",113],["Atletico Madrid","Atlético","ESP","A","R",127],["Borussia Monchengladbach","Gladbach","GER","B","R",26],["Porto","Porto","POR","C","R",93],["Atalanta","Atalanta","ITA","D","R",33],["Sevilla","Sevilla","ESP","E","R",102],["Lazio","Lazio","ITA","F","R",41],["Barcelona","Barcelona","ESP","G","R",128],["RB Leipzig","Leipzig","GER","H","R",66]],
+ "2019/20": [["Paris Saint-Germain","PSG","FRA","A","W",103],["Bayern Munich","Bayern","GER","B","W",128],["Manchester City","Man City","ENG","C","W",106],["Juventus","Juventus","ITA","D","W",124],["Liverpool","Liverpool","ENG","E","W",92],["Barcelona","Barcelona","ESP","F","W",138],["RB Leipzig","Leipzig","GER","G","W",55],["Valencia","Valencia","ESP","H","W",62],["Real Madrid","R. Madrid","ESP","A","R",146],["Tottenham Hotspur","Spurs","ENG","B","R",79],["Atalanta","Atalanta","ITA","C","R",14],["Atletico Madrid","Atlético","ESP","D","R",127],["Napoli","Napoli","ITA","E","R",80],["Borussia Dortmund","Dortmund","GER","F","R",85],["Lyon","Lyon","FRA","G","R",59],["Chelsea","Chelsea","ENG","H","R",92]],
+ "2018/19": [["Borussia Dortmund","Dortmund","GER","A","W",89],["Barcelona","Barcelona","ESP","B","W",128],["Paris Saint-Germain","PSG","FRA","C","W",103],["Porto","Porto","POR","D","W",93],["Bayern Munich","Bayern","GER","E","W",135],["Manchester City","Man City","ENG","F","W",100],["Real Madrid","R. Madrid","ESP","G","W",162],["Juventus","Juventus","ITA","H","W",126],["Atletico Madrid","Atlético","ESP","A","R",140],["Tottenham Hotspur","Spurs","ENG","B","R",67],["Liverpool","Liverpool","ENG","C","R",59],["Schalke 04","Schalke","GER","D","R",62],["Ajax","Ajax","NED","E","R",70],["Lyon","Lyon","FRA","F","R",54],["Roma","Roma","ITA","G","R",64],["Manchester United","Man Utd","ENG","H","R",82]],
+ "2017/18": [["Manchester United","Man Utd","ENG","A","W",75],["Paris Saint-Germain","PSG","FRA","B","W",115],["Roma","Roma","ITA","C","W",73],["Barcelona","Barcelona","ESP","D","W",140],["Liverpool","Liverpool","ENG","E","W",51],["Manchester City","Man City","ENG","F","W",85],["Besiktas","Beşiktaş","TUR","G","W",70],["Tottenham Hotspur","Spurs","ENG","H","W",41],["Basel","Basel","SUI","A","R",72],["Bayern Munich","Bayern","GER","B","R",155],["Chelsea","Chelsea","ENG","C","R",98],["Juventus","Juventus","ITA","D","R",133],["Sevilla","Sevilla","ESP","E","R",106],["Shakhtar Donetsk","Shakhtar","UKR","F","R",80],["Porto","Porto","POR","G","R",95],["Real Madrid","R. Madrid","ESP","H","R",162]],
  "2022/23": [["Napoli","Napoli","ITA","A","W",75],["Porto","Porto","POR","B","W",81],["Bayern Munich","Bayern","GER","C","W",138],["Tottenham Hotspur","Spurs","ENG","D","W",83],["Chelsea","Chelsea","ENG","E","W",123],["Real Madrid","R. Madrid","ESP","F","W",121],["Manchester City","Man City","ENG","G","W",134],["Benfica","Benfica","POR","H","W",61],["Liverpool","Liverpool","ENG","A","R",134],["Club Brugge","Brugge","BEL","B","R",52],["Inter Milan","Inter","ITA","C","R",67],["Eintracht Frankfurt","Frankfurt","GER","D","R",61],["AC Milan","Milan","ITA","E","R",38],["RB Leipzig","Leipzig","GER","F","R",83],["Borussia Dortmund","Dortmund","GER","G","R",78],["Paris Saint-Germain","PSG","FRA","H","R",112]]
 };
 const SEASONS = {};
@@ -307,7 +315,7 @@ function rebuild(){
  EO = Engine(teams, 0, "at_most");
  EM = S.on ? Engine(teams, 1, S.mode) : null;
  if(!EO.possible){ $("boards").innerHTML = `<p class="err">No legal draw exists for this team list.</p>`; return; }
- if(EM && !EM.possible){ S.mode="at_most"; $("force").checked=false; EM = Engine(teams, 1, "at_most"); }
+ if(EM && !EM.possible){ S.mode="at_most"; EM = Engine(teams, 1, "at_most"); }
  AO = analyse(EO, S.bigN); AM = EM ? analyse(EM, S.bigN) : null;
  if(showcase) S.seed = showcaseSeed();
  if(!S.pick || !teams.some(t=>t.name===S.pick)) S.pick = mostChanged();
@@ -324,7 +332,13 @@ function mostChanged(){
 }
 
 function renderSeasons(){
- $("season").innerHTML = Object.keys(SEASONS).map(k=>`<button data-k="${esc(k)}" aria-pressed="${k===S.key}">${esc(k==="Custom"?"Your teams":k)}</button>`).join("");
+ const keys = Object.keys(SEASONS).filter(k=>k!=="Custom").sort().reverse().concat(SEASONS.Custom?["Custom"]:[]);
+ $("season").innerHTML = keys.map(k=>`<option value="${esc(k)}"${k===S.key?" selected":""}>${esc(k==="Custom"?"Your teams":k)}</option>`).join("");
+ // explain the chosen rule in one line
+ for(const b of $("mode").children){ b.setAttribute("aria-pressed", b.dataset.m===S.mode); b.disabled=!S.on; }
+ $("hint").innerHTML = !S.on ? "Switch is off: the normal old rules, no same-country games."
+  : S.mode==="exactly" ? "<b>Derby every draw:</b> the computer makes sure every draw has exactly one same-country game."
+  : "<b>Derby can happen:</b> one same-country game is allowed, but only if the balls land that way.";
 }
 function boardHTML(E, ties, title, sub){
  const rows = ties.map(([r,w],i) => {
@@ -465,9 +479,9 @@ function applyTeams(text){
 }
 
 // ---------- wiring
-$("season").onclick = e => { const k=e.target.dataset?.k; if(!k) return; S.key=k; showcase=true; $("csv").value=toCSV(SEASONS[k]); rebuild(); };
-$("toggle").onchange = e => { S.on=e.target.checked; $("force").disabled=!S.on; rebuild(); };
-$("force").onchange = e => { S.mode=e.target.checked?"exactly":"at_most"; rebuild(); };
+$("season").onchange = e => { const k=e.target.value; S.key=k; showcase=true; $("csv").value=toCSV(SEASONS[k]); rebuild(); };
+$("toggle").onchange = e => { S.on=e.target.checked; rebuild(); };
+$("mode").onclick = e => { const m=e.target.dataset?.m; if(!m||!S.on) return; S.mode=m; rebuild(); };
 $("drawBtn").onclick = () => { showcase=false; S.seed=Math.floor(Math.random()*1e9); renderBoards(); };
 $("pick").onclick = e => { const n=e.target.dataset?.n; if(n){S.pick=n; renderPick();} };
 $("mxTabs").onclick = e => { const v=e.target.dataset?.v; if(v){S.view=v; renderMatrix();} };

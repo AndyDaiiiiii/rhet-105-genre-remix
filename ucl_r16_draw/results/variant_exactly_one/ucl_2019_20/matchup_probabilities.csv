@@ -1,0 +1,57 @@
+runner_up,runner_up_assoc,winner,winner_assoc,same_association,p_original_exact,p_original_montecarlo,p_modified_exact,p_modified_montecarlo,delta_exact
+Real Madrid,ESP,Bayern Munich,GER,False,0.180844,0.17799,0.160832,0.15946,-0.020012
+Real Madrid,ESP,Manchester City,ENG,False,0.215779,0.21877,0.171438,0.1703,-0.044341
+Real Madrid,ESP,Juventus,ITA,False,0.211469,0.21036,0.177484,0.17707,-0.033985
+Real Madrid,ESP,Liverpool,ENG,False,0.215779,0.21687,0.171438,0.17325,-0.044341
+Real Madrid,ESP,Barcelona,ESP,True,0.0,0.0,0.07881,0.07937,0.07881
+Real Madrid,ESP,RB Leipzig,GER,False,0.176128,0.17601,0.160976,0.1606,-0.015152
+Real Madrid,ESP,Valencia,ESP,True,0.0,0.0,0.079021,0.07995,0.079021
+Tottenham Hotspur,ENG,Paris Saint-Germain,FRA,False,0.173331,0.17204,0.158457,0.15782,-0.014874
+Tottenham Hotspur,ENG,Manchester City,ENG,True,0.0,0.0,0.0776,0.07651,0.0776
+Tottenham Hotspur,ENG,Juventus,ITA,False,0.207197,0.2064,0.17478,0.17435,-0.032417
+Tottenham Hotspur,ENG,Liverpool,ENG,True,0.0,0.0,0.0776,0.07695,0.0776
+Tottenham Hotspur,ENG,Barcelona,ESP,False,0.220037,0.21997,0.17301,0.17552,-0.047027
+Tottenham Hotspur,ENG,RB Leipzig,GER,False,0.173357,0.17366,0.161001,0.16148,-0.012356
+Tottenham Hotspur,ENG,Valencia,ESP,False,0.226079,0.22793,0.177552,0.17737,-0.048527
+Atalanta,ITA,Paris Saint-Germain,FRA,False,0.145389,0.14631,0.14233,0.14166,-0.003059
+Atalanta,ITA,Bayern Munich,GER,False,0.15033,0.15097,0.146113,0.14547,-0.004217
+Atalanta,ITA,Juventus,ITA,True,0.0,0.0,0.074564,0.07493,0.074564
+Atalanta,ITA,Liverpool,ENG,False,0.184382,0.18286,0.169675,0.16679,-0.014707
+Atalanta,ITA,Barcelona,ESP,False,0.185539,0.1852,0.163003,0.16361,-0.022536
+Atalanta,ITA,RB Leipzig,GER,False,0.144954,0.14508,0.142055,0.14277,-0.002899
+Atalanta,ITA,Valencia,ESP,False,0.189406,0.18958,0.162259,0.16477,-0.027147
+Atletico Madrid,ESP,Paris Saint-Germain,FRA,False,0.184254,0.18317,0.167131,0.16657,-0.017123
+Atletico Madrid,ESP,Bayern Munich,GER,False,0.186929,0.18839,0.162042,0.16186,-0.024887
+Atletico Madrid,ESP,Manchester City,ENG,False,0.223991,0.22541,0.17414,0.17419,-0.049851
+Atletico Madrid,ESP,Liverpool,ENG,False,0.223991,0.22382,0.17414,0.17453,-0.049851
+Atletico Madrid,ESP,Barcelona,ESP,True,0.0,0.0,0.080125,0.08057,0.080125
+Atletico Madrid,ESP,RB Leipzig,GER,False,0.180836,0.17921,0.161903,0.16111,-0.018933
+Atletico Madrid,ESP,Valencia,ESP,True,0.0,0.0,0.080519,0.08117,0.080519
+Napoli,ITA,Paris Saint-Germain,FRA,False,0.145389,0.14669,0.14233,0.14482,-0.003059
+Napoli,ITA,Bayern Munich,GER,False,0.15033,0.15084,0.146113,0.14807,-0.004217
+Napoli,ITA,Manchester City,ENG,False,0.184382,0.18121,0.169675,0.17044,-0.014707
+Napoli,ITA,Juventus,ITA,True,0.0,0.0,0.074564,0.07246,0.074564
+Napoli,ITA,Barcelona,ESP,False,0.185539,0.18543,0.163003,0.16162,-0.022536
+Napoli,ITA,RB Leipzig,GER,False,0.144954,0.14548,0.142055,0.14127,-0.002899
+Napoli,ITA,Valencia,ESP,False,0.189406,0.19035,0.162259,0.16132,-0.027147
+Borussia Dortmund,GER,Paris Saint-Germain,FRA,False,0.169852,0.16967,0.158928,0.15695,-0.010924
+Borussia Dortmund,GER,Bayern Munich,GER,True,0.0,0.0,0.074421,0.07453,0.074421
+Borussia Dortmund,GER,Manchester City,ENG,False,0.206167,0.20656,0.172019,0.17317,-0.034148
+Borussia Dortmund,GER,Juventus,ITA,False,0.200116,0.20087,0.169448,0.16941,-0.030668
+Borussia Dortmund,GER,Liverpool,ENG,False,0.206167,0.20723,0.172019,0.17284,-0.034148
+Borussia Dortmund,GER,RB Leipzig,GER,True,0.0,0.0,0.073528,0.07522,0.073528
+Borussia Dortmund,GER,Valencia,ESP,False,0.217697,0.21567,0.179638,0.17788,-0.038059
+Lyon,FRA,Paris Saint-Germain,FRA,True,0.0,0.0,0.071054,0.0706,0.071054
+Lyon,FRA,Bayern Munich,GER,False,0.142559,0.14244,0.143111,0.14303,0.000552
+Lyon,FRA,Manchester City,ENG,False,0.169681,0.16805,0.156031,0.15669,-0.01365
+Lyon,FRA,Juventus,ITA,False,0.164551,0.16584,0.152708,0.15385,-0.011843
+Lyon,FRA,Liverpool,ENG,False,0.169681,0.16922,0.156031,0.1566,-0.01365
+Lyon,FRA,Barcelona,ESP,False,0.176116,0.17798,0.162314,0.16169,-0.013802
+Lyon,FRA,Valencia,ESP,False,0.177411,0.17647,0.158751,0.15754,-0.01866
+Chelsea,ENG,Paris Saint-Germain,FRA,False,0.181785,0.18212,0.159769,0.16158,-0.022016
+Chelsea,ENG,Bayern Munich,GER,False,0.189008,0.18937,0.167368,0.16758,-0.02164
+Chelsea,ENG,Manchester City,ENG,True,0.0,0.0,0.079097,0.0787,0.079097
+Chelsea,ENG,Juventus,ITA,False,0.216666,0.21653,0.176453,0.17793,-0.040213
+Chelsea,ENG,Liverpool,ENG,True,0.0,0.0,0.079097,0.07904,0.079097
+Chelsea,ENG,Barcelona,ESP,False,0.232769,0.23142,0.179735,0.17762,-0.053034
+Chelsea,ENG,RB Leipzig,GER,False,0.179772,0.18056,0.158481,0.15755,-0.021291

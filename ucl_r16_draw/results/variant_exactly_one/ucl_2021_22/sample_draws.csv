@@ -1,0 +1,81 @@
+rule_set,draw_no,tie_no,runner_up,winner,same_association
+original,1,1,Chelsea,Real Madrid,False
+original,1,2,Villarreal,Lille,False
+original,1,3,Sporting CP,Liverpool,False
+original,1,4,Benfica,Manchester United,False
+original,1,5,Atletico Madrid,Juventus,False
+original,1,6,Inter Milan,Ajax,False
+original,1,7,Paris Saint-Germain,Bayern Munich,False
+original,1,8,Red Bull Salzburg,Manchester City,False
+original,2,1,Inter Milan,Lille,False
+original,2,2,Chelsea,Bayern Munich,False
+original,2,3,Benfica,Juventus,False
+original,2,4,Atletico Madrid,Manchester United,False
+original,2,5,Sporting CP,Liverpool,False
+original,2,6,Paris Saint-Germain,Real Madrid,False
+original,2,7,Red Bull Salzburg,Ajax,False
+original,2,8,Villarreal,Manchester City,False
+original,3,1,Villarreal,Bayern Munich,False
+original,3,2,Sporting CP,Real Madrid,False
+original,3,3,Atletico Madrid,Manchester United,False
+original,3,4,Red Bull Salzburg,Juventus,False
+original,3,5,Benfica,Liverpool,False
+original,3,6,Inter Milan,Manchester City,False
+original,3,7,Paris Saint-Germain,Ajax,False
+original,3,8,Chelsea,Lille,False
+original,4,1,Benfica,Juventus,False
+original,4,2,Villarreal,Ajax,False
+original,4,3,Red Bull Salzburg,Bayern Munich,False
+original,4,4,Chelsea,Real Madrid,False
+original,4,5,Sporting CP,Liverpool,False
+original,4,6,Paris Saint-Germain,Manchester United,False
+original,4,7,Inter Milan,Manchester City,False
+original,4,8,Atletico Madrid,Lille,False
+original,5,1,Chelsea,Real Madrid,False
+original,5,2,Sporting CP,Manchester United,False
+original,5,3,Villarreal,Ajax,False
+original,5,4,Inter Milan,Lille,False
+original,5,5,Atletico Madrid,Juventus,False
+original,5,6,Red Bull Salzburg,Manchester City,False
+original,5,7,Benfica,Liverpool,False
+original,5,8,Paris Saint-Germain,Bayern Munich,False
+modified,1,1,Chelsea,Liverpool,True
+modified,1,2,Villarreal,Juventus,False
+modified,1,3,Sporting CP,Real Madrid,False
+modified,1,4,Benfica,Manchester United,False
+modified,1,5,Atletico Madrid,Lille,False
+modified,1,6,Inter Milan,Ajax,False
+modified,1,7,Paris Saint-Germain,Bayern Munich,False
+modified,1,8,Red Bull Salzburg,Manchester City,False
+modified,2,1,Inter Milan,Lille,False
+modified,2,2,Chelsea,Bayern Munich,False
+modified,2,3,Red Bull Salzburg,Liverpool,False
+modified,2,4,Villarreal,Ajax,False
+modified,2,5,Benfica,Manchester City,False
+modified,2,6,Atletico Madrid,Real Madrid,True
+modified,2,7,Sporting CP,Manchester United,False
+modified,2,8,Paris Saint-Germain,Juventus,False
+modified,3,1,Red Bull Salzburg,Ajax,False
+modified,3,2,Sporting CP,Juventus,False
+modified,3,3,Atletico Madrid,Bayern Munich,False
+modified,3,4,Villarreal,Lille,False
+modified,3,5,Benfica,Liverpool,False
+modified,3,6,Inter Milan,Manchester City,False
+modified,3,7,Paris Saint-Germain,Real Madrid,False
+modified,3,8,Chelsea,Manchester United,True
+modified,4,1,Benfica,Juventus,False
+modified,4,2,Villarreal,Ajax,False
+modified,4,3,Red Bull Salzburg,Bayern Munich,False
+modified,4,4,Chelsea,Manchester City,True
+modified,4,5,Sporting CP,Real Madrid,False
+modified,4,6,Paris Saint-Germain,Manchester United,False
+modified,4,7,Inter Milan,Liverpool,False
+modified,4,8,Atletico Madrid,Lille,False
+modified,5,1,Chelsea,Bayern Munich,False
+modified,5,2,Red Bull Salzburg,Juventus,False
+modified,5,3,Atletico Madrid,Real Madrid,True
+modified,5,4,Benfica,Lille,False
+modified,5,5,Inter Milan,Ajax,False
+modified,5,6,Villarreal,Liverpool,False
+modified,5,7,Paris Saint-Germain,Manchester United,False
+modified,5,8,Sporting CP,Manchester City,False
