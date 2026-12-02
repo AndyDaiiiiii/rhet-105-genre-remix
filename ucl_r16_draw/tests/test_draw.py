@@ -11,6 +11,7 @@ sys.path.insert(0, str(ROOT))
 from r16draw import DrawEngine, load_season, modified_rules, original_rules  # noqa: E402
 from r16draw.analysis import exact_probabilities, monte_carlo  # noqa: E402
 from r16draw.rules import EXACTLY  # noqa: E402
+from r16draw.teams import RUNNER_UP, WINNER  # noqa: E402
 
 SEASONS = [load_season(p) for p in sorted((ROOT / "data").glob("*.*"))]
 RULES = [original_rules(), modified_rules(1), modified_rules(1, EXACTLY), modified_rules(2)]
@@ -44,7 +45,11 @@ def test_draws_always_legal():
                 ties = eng.draw(rng)
                 assert sorted(r for r, _ in ties) == list(range(eng.n))
                 assert sorted(w for _, w in ties) == list(range(eng.n))
-                for r, w in ties:   # same-group rule is never relaxed
+                for r, w in ties:
+                    # winner v runner-up rule is never relaxed
+                    assert eng.runners_up[r].position == RUNNER_UP
+                    assert eng.winners[w].position == WINNER
+                    # same-group rule is never relaxed
                     assert eng.runners_up[r].group != eng.winners[w].group
                 exc = sum(eng.pair_cost(r, w) for r, w in ties)
                 assert eng._final_ok(exc)
