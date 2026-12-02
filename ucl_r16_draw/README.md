@@ -12,10 +12,11 @@ same-association rule**.
 `app/index.html` is a self-contained interactive version (no build step and no
 server; open it in a browser). It runs the same draw engine in JavaScript:
 
-* **Two live draw boards.** Old rules and the modified rules are drawn with the same random balls, and the same-country tie is highlighted in gold.
-* **Controls.** Season picker (2017/18 to 2023/24), the **on/off toggle** for the one-tie exception, and *Derby can happen* (at most one) vs *Derby every draw* (exactly one), with a one-line explanation of the chosen option.
-* **Headline stats.** Exact odds of every same-country tie, and the full 8×8 probability matrix (with a *Change* view).
-* **Effects on clubs.** Who gets a harder or easier draw, and an in-browser Monte Carlo check.
+* **Odds of every game.** The main view is a grid with each possible game's chance under the old rules and under the modified rule. Cells are coloured by whether the game got more or less likely, and tapping one explains why.
+* **Scoreboard.** The most likely game, the range of odds (how uneven the draw is) and the number of possible games, old against new.
+* **Biggest moves and team picker.** The games whose odds change most, and one club's odds against every opponent.
+* **Controls.** Season picker (2017/18 to 2023/24), the **on/off toggle** for the one-tie exception, and *Can happen* (at most one) vs *Every draw* (exactly one).
+* **Try a draw.** Both rule sets drawn with the same random balls, each game shown with its probability.
 * **Your own teams.** Paste or upload your own CSV team list.
 
 ---
