@@ -91,6 +91,26 @@ def test_toggle_zero_equals_original():
         assert a == b
 
 
+def test_reproduces_boczon_wilson_psg_2018():
+    """Boczoń and Wilson (3479): PSG 29.4% v Chelsea, 10.5% v Porto."""
+    season = load_season(ROOT / "data" / "ucl_2017_18.json")
+    eng = DrawEngine(season, original_rules())
+    P = exact_probabilities(eng).pair_prob
+    w = [t.name for t in eng.winners].index("Paris Saint-Germain")
+    names = [t.name for t in eng.runners_up]
+    assert round(100 * P[names.index("Chelsea")][w], 1) == 29.4
+    assert round(100 * P[names.index("Porto")][w], 1) == 10.5
+
+
+def test_fairness_check_only_switches_2017_18():
+    from r16draw.analysis import fairness_check
+    for path in sorted((ROOT / "data").glob("ucl_*.json")):
+        season = load_season(path)
+        o, m = DrawEngine(season, original_rules()), DrawEngine(season, modified_rules(1))
+        c = fairness_check(o, exact_probabilities(o).pair_prob, m, exact_probabilities(m).pair_prob)
+        assert (c["verdict"] == "switch to relaxed rule") == (path.stem == "ucl_2017_18")
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

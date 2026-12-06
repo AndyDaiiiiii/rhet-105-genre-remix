@@ -140,6 +140,14 @@
       "Manchester City": 71.00000000000149,
       "Barcelona": 72.71428571428689
     },
-    "max_abs_error_exact_vs_mc": 0.003032857142854478
+    "max_abs_error_exact_vs_mc": 0.003032857142854478,
+    "fairness_check": {
+      "line": 2.0,
+      "worst_gap_old": 1.514514912756358,
+      "worst_club_old": "Real Sociedad",
+      "worst_gap_new": 1.0000000000000222,
+      "worst_club_new": "Manchester City",
+      "verdict": "keep old rule"
+    }
   }
 }

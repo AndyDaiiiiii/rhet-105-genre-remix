@@ -173,6 +173,14 @@
       "Real Madrid": 71.47975910569457,
       "Juventus": 75.13082006582496
     },
-    "max_abs_error_exact_vs_mc": 0.0025994680887748978
+    "max_abs_error_exact_vs_mc": 0.0025994680887748978,
+    "fairness_check": {
+      "line": 2.0,
+      "worst_gap_old": 1.7755350006834385,
+      "worst_club_old": "Ajax",
+      "worst_gap_new": 2.4473565694400277,
+      "worst_club_new": "Roma",
+      "verdict": "keep old rule"
+    }
   }
 }

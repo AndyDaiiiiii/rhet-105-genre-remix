@@ -170,6 +170,14 @@
       "Manchester City": 74.31310145590152,
       "Benfica": 76.0526188213865
     },
-    "max_abs_error_exact_vs_mc": 0.003874602869271354
+    "max_abs_error_exact_vs_mc": 0.003874602869271354,
+    "fairness_check": {
+      "line": 2.0,
+      "worst_gap_old": 1.937686631822362,
+      "worst_club_old": "Real Madrid",
+      "worst_gap_new": 2.1697705429787457,
+      "worst_club_new": "AC Milan",
+      "verdict": "keep old rule"
+    }
   }
 }

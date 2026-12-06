@@ -175,6 +175,14 @@
       "Juventus": 74.79356276755556,
       "Paris Saint-Germain": 77.34037523733481
     },
-    "max_abs_error_exact_vs_mc": 0.0028940007343803698
+    "max_abs_error_exact_vs_mc": 0.0028940007343803698,
+    "fairness_check": {
+      "line": 2.0,
+      "worst_gap_old": 1.9393015422519857,
+      "worst_club_old": "Lazio",
+      "worst_gap_new": 2.4651373306276496,
+      "worst_club_new": "Atalanta",
+      "verdict": "keep old rule"
+    }
   }
 }

@@ -163,6 +163,14 @@
       "Lille": 78.8812634523493,
       "Juventus": 76.67979770621743
     },
-    "max_abs_error_exact_vs_mc": 0.0030908344081068406
+    "max_abs_error_exact_vs_mc": 0.0030908344081068406,
+    "fairness_check": {
+      "line": 2.0,
+      "worst_gap_old": 1.930191965038454,
+      "worst_club_old": "Bayern Munich",
+      "worst_gap_new": 2.100443266893794,
+      "worst_club_new": "Lille",
+      "verdict": "keep old rule"
+    }
   }
 }

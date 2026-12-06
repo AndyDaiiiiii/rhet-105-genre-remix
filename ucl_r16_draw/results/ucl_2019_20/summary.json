@@ -195,6 +195,14 @@
       "RB Leipzig": 91.14008378310017,
       "Valencia": 74.002375239274
     },
-    "max_abs_error_exact_vs_mc": 0.0031446007786225527
+    "max_abs_error_exact_vs_mc": 0.0031446007786225527,
+    "fairness_check": {
+      "line": 2.0,
+      "worst_gap_old": 1.3258169772067112,
+      "worst_club_old": "Bayern Munich",
+      "worst_gap_new": 2.967775525675814,
+      "worst_club_new": "Borussia Dortmund",
+      "verdict": "keep old rule"
+    }
   }
 }

@@ -117,6 +117,36 @@ def monte_carlo(engine: DrawEngine, n_sims: int, seed: int, big_top_n: int,
     return res
 
 
+# ------------------------------------------------------------- fairness check
+FAIRNESS_LINE = 2.0   # most likely allowed opponent / least likely allowed opponent
+
+
+def opponent_gap(probs) -> float:
+    """Ratio between a club's most likely and least likely allowed opponent."""
+    ps = [p for p in probs if p > 1e-9]
+    return max(ps) / min(ps)
+
+
+def worst_gap(engine: DrawEngine, P) -> tuple[float, str]:
+    """The largest opponent gap of any club in the draw, and which club has it."""
+    n = engine.n
+    gaps = [(opponent_gap(P[r]), engine.runners_up[r].name) for r in range(n)]
+    gaps += [(opponent_gap([P[r][w] for r in range(n)]), engine.winners[w].name) for w in range(n)]
+    return max(gaps)
+
+
+def fairness_check(old: DrawEngine, P_old, new: DrawEngine, P_new,
+                   line: float = FAIRNESS_LINE) -> dict:
+    """The essay's proposal: switch to the relaxed rule only if the old rule
+    pushes some club past the line AND the relaxed rule lowers the worst gap."""
+    g_old, c_old = worst_gap(old, P_old)
+    g_new, c_new = worst_gap(new, P_new)
+    switch = g_old >= line and g_new < g_old
+    return {"line": line, "worst_gap_old": g_old, "worst_club_old": c_old,
+            "worst_gap_new": g_new, "worst_club_new": c_new,
+            "verdict": "switch to relaxed rule" if switch else "keep old rule"}
+
+
 # ------------------------------------------------------------------- metrics
 def entropy_bits(probs) -> float:
     return -sum(p * math.log2(p) for p in probs if p > 0)

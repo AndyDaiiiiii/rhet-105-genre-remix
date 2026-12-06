@@ -165,6 +165,14 @@
       "Besiktas": 114.93539748675396,
       "Tottenham Hotspur": 106.05931329665594
     },
-    "max_abs_error_exact_vs_mc": 0.003271731038473391
+    "max_abs_error_exact_vs_mc": 0.003271731038473391,
+    "fairness_check": {
+      "line": 2.0,
+      "worst_gap_old": 2.8640065281555196,
+      "worst_club_old": "Barcelona",
+      "worst_gap_new": 2.101337192766603,
+      "worst_club_new": "Barcelona",
+      "verdict": "switch to relaxed rule"
+    }
   }
 }

@@ -7,17 +7,43 @@ same-association rule**.
 
 ---
 
-## Web app
+## Web app: genre remix of the position essay
 
-`app/index.html` is a self-contained interactive version (no build step and no
-server; open it in a browser). It runs the same draw engine in JavaScript:
+`app/index.html` is a self-contained website (no build step) that remixes the
+position essay *How Fair Is the Champions League Draw? Rethinking the
+Association Restriction* for younger fans. It argues the essay's position:
+keep the winner v runner-up and same-group rules, and relax the same-country
+rule to allow at most one same-country game, only when a fairness check says
+the old rule is too lopsided.
 
-* **Odds of every game.** The main view is a grid with each possible game's chance under the old rules and under the modified rule. Cells are coloured by whether the game got more or less likely, and tapping one explains why.
-* **Scoreboard.** The most likely game, the range of odds (how uneven the draw is) and the number of possible games, old against new.
-* **Biggest moves and team picker.** The games whose odds change most, and one club's odds against every opponent.
-* **Controls.** Season picker (2017/18 to 2023/24), the **on/off toggle** for the one-tie exception, and *Can happen* (at most one) vs *Every draw* (exactly one).
-* **Try a draw.** Both rule sets drawn with the same random balls, each game shown with its probability.
-* **Your own teams.** Paste or upload your own CSV team list.
+Sections:
+* **Hero.** The claim, plus PSG's 2017/18 opponents as live bars (Chelsea 29.4% v Porto 10.5%, matching Boczoń and Wilson), switchable to the modified rule.
+* **Three rules, keep two.** Which restrictions stay and which gets rethought.
+* **The fix.** Set a 2× line in advance, let the computer check, then draw the balls as normal.
+* **The check, season by season.** Each season's worst opponent gap under both rules, and the verdict.
+* **See the odds yourself.** The transparency tool: an odds grid, a club picker and a live draw.
+* **Research, objections, conclusion, Works Cited and an "About this remix" note.**
+
+### The 2× fairness check
+
+For each club, the *opponent gap* is its most likely allowed opponent's
+probability divided by its least likely one. The check switches to the relaxed
+rule only if some club's gap is at least 2× under the old rule **and** the
+relaxed rule lowers the worst gap. The CLI prints this verdict for every season
+(`fairness_check` in `r16draw/analysis.py`).
+
+| Season | Worst gap, old rule | Worst gap, relaxed rule | Verdict |
+|---|---|---|---|
+| 2017/18 | 2.86× (Barcelona) | 2.10× | switch |
+| 2018/19 | 1.78× | 2.45× | keep |
+| 2019/20 | 1.33× | 2.97× | keep |
+| 2020/21 | 1.94× | 2.47× | keep |
+| 2021/22 | 1.93× | 2.10× | keep |
+| 2022/23 | 1.94× | 2.17× | keep |
+| 2023/24 | 1.51× | 1.00× | keep |
+
+In 5 of 7 seasons, relaxing the rule anyway would have *raised* the worst gap,
+because newly allowed same-country games tend to get small probabilities.
 
 ---
 

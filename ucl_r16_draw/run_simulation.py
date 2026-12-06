@@ -27,7 +27,7 @@ import time
 from pathlib import Path
 
 from r16draw import DrawEngine, load_season, modified_rules, original_rules
-from r16draw.analysis import exact_probabilities, monte_carlo, summarize
+from r16draw.analysis import exact_probabilities, fairness_check, monte_carlo, summarize
 from r16draw.report import write_outputs, write_overview
 
 HERE = Path(__file__).resolve().parent
@@ -85,6 +85,12 @@ def main() -> None:
                   f"E[big clashes]: {summ['expected_big_clashes_per_draw']:.3f} | "
                   f"exact-vs-MC max err: {summ['max_abs_error_exact_vs_mc']:.4f} | "
                   f"{time.time() - t0:.1f}s")
+        if {"original", "modified"} <= runs.keys():
+            o, m = runs["original"], runs["modified"]
+            check = fairness_check(o["engine"], o["exact"].pair_prob, m["engine"], m["exact"].pair_prob)
+            m["summary"]["fairness_check"] = check
+            print(f"  [2x fairness check] worst gap {check['worst_gap_old']:.2f}x ({check['worst_club_old']}) "
+                  f"-> {check['worst_gap_new']:.2f}x ({check['worst_club_new']}): {check['verdict']}")
         out = write_outputs(a.out / path.stem, runs, cfg)
         print(f"  -> results written to {out}")
         all_runs[path.stem] = runs
